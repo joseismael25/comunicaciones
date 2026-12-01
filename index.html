@@ -1,0 +1,1263 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto individual sobre el rol de la comunicación asertiva en el desempeño del tecnólogo en Análisis y Desarrollo de Software.">
+    <title>Comunicación Asertiva | José Ismael Díaz</title>
+
+    <style>
+        :root {
+            --fondo: #071426;
+            --fondo2: #0d2038;
+            --tarjeta: #122a46;
+            --azul: #1685e8;
+            --celeste: #55c5f5;
+            --blanco: #ffffff;
+            --gris: #b5c5d8;
+            --borde: rgba(255,255,255,0.10);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--fondo);
+            color: var(--blanco);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        section {
+            padding: 100px 8%;
+            scroll-margin-top: 75px;
+        }
+
+        .contenedor {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* NAVEGACIÓN */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(7,20,38,0.94);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--borde);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: auto;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--celeste);
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 22px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--gris);
+            font-size: 13px;
+            transition: .3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--celeste);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* PORTADA */
+
+        #inicio {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background:
+                radial-gradient(circle at 80% 40%, #12528b55, transparent 35%),
+                linear-gradient(135deg, #071426, #102b4b);
+            padding-top: 130px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.3fr .7fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: #1685e822;
+            border: 1px solid #1685e855;
+            color: var(--celeste);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 5vw, 62px);
+            line-height: 1.15;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--celeste);
+        }
+
+        .hero p {
+            color: var(--gris);
+            max-width: 600px;
+            margin-bottom: 30px;
+            font-size: 17px;
+        }
+
+        .boton {
+            display: inline-block;
+            background: var(--azul);
+            color: white;
+            padding: 13px 25px;
+            border-radius: 9px;
+            font-weight: 700;
+            transition: .3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .boton:hover {
+            background: var(--celeste);
+            color: #071426;
+            transform: translateY(-3px);
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-icon {
+            width: 270px;
+            height: 270px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 115px;
+            background: linear-gradient(135deg, #1685e855, #55c5f522);
+            border: 2px solid #55c5f566;
+            box-shadow: 0 0 70px #1685e833;
+            animation: flotar 4s ease-in-out infinite;
+        }
+
+        @keyframes flotar {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* TÍTULOS */
+
+        .titulo {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .titulo small {
+            color: var(--celeste);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 700;
+        }
+
+        .titulo h2 {
+            font-size: clamp(27px, 4vw, 40px);
+            margin: 10px 0;
+        }
+
+        .titulo p {
+            color: var(--gris);
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* TARJETAS */
+
+        #importancia {
+            background: var(--fondo2);
+        }
+
+        .introduccion {
+            max-width: 950px;
+            margin: auto;
+            text-align: center;
+            color: var(--gris);
+            font-size: 17px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .tarjeta {
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            padding: 30px;
+            border-radius: 16px;
+            transition: .3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-8px);
+            border-color: var(--celeste);
+        }
+
+        .icono {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .tarjeta h3 {
+            color: var(--celeste);
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            color: var(--gris);
+            font-size: 15px;
+        }
+
+        /* BENEFICIOS */
+
+        .beneficios {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .beneficio {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .numero {
+            min-width: 45px;
+            height: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #1685e833;
+            color: var(--celeste);
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 20px;
+        }
+
+        .ejemplo {
+            margin-top: 15px;
+            background: #071426;
+            padding: 13px;
+            border-left: 3px solid var(--celeste);
+            border-radius: 5px;
+            font-size: 14px;
+            color: #c5d8eb;
+        }
+
+        /* TIPOS DE COMUNICACIÓN */
+
+        #tipos {
+            background: var(--fondo2);
+        }
+
+        .tipo {
+            border-top: 4px solid var(--azul);
+        }
+
+        .tipo.pasiva {
+            border-top-color: #f0b94b;
+        }
+
+        .tipo.agresiva {
+            border-top-color: #f36b6b;
+        }
+
+        .tipo.asertiva {
+            border-top-color: #37d6a0;
+        }
+
+        .reflexion-grupal {
+            margin-top: 40px;
+            background: linear-gradient(135deg, #123b62, #102943);
+            padding: 35px;
+            border-radius: 16px;
+            border: 1px solid #55c5f544;
+        }
+
+        .reflexion-grupal h3 {
+            color: var(--celeste);
+            margin-bottom: 15px;
+        }
+
+        .reflexion-grupal p {
+            color: var(--gris);
+        }
+
+        /* PRESENTACIÓN PERSONAL */
+
+        #equipo {
+            background: var(--fondo);
+        }
+
+        .perfil-contenedor {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .perfil {
+            text-align: center;
+            background: var(--tarjeta);
+            padding: 40px;
+            border: 1px solid var(--borde);
+            border-radius: 20px;
+            transition: .3s;
+        }
+
+        .perfil:hover {
+            transform: translateY(-7px);
+            border-color: var(--celeste);
+        }
+
+        .avatar {
+            width: 125px;
+            height: 125px;
+            margin: auto auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--azul), var(--celeste));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 55px;
+            border: 4px solid #ffffff33;
+        }
+
+        .perfil h3 {
+            font-size: 24px;
+            color: var(--celeste);
+            margin-bottom: 8px;
+        }
+
+        .perfil .rol {
+            display: inline-block;
+            background: #1685e833;
+            color: var(--celeste);
+            border-radius: 20px;
+            padding: 6px 18px;
+            font-size: 13px;
+            margin: 15px 0;
+        }
+
+        .perfil p {
+            color: var(--gris);
+            font-size: 15px;
+        }
+
+        .datos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 15px 0;
+        }
+
+        .dato {
+            background: #071426;
+            padding: 8px 14px;
+            border-radius: 8px;
+            color: var(--gris);
+            font-size: 13px;
+        }
+
+        /* PORTAFOLIO */
+
+        #trabajos {
+            background: var(--fondo2);
+        }
+
+        .portafolio {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .trabajo {
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .trabajo:hover {
+            transform: translateY(-7px);
+            border-color: var(--celeste);
+        }
+
+        .trabajo-img {
+            background: linear-gradient(135deg, #1262a5, #0a2440);
+            height: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 70px;
+        }
+
+        .trabajo-info {
+            padding: 30px;
+        }
+
+        .trabajo-info h3 {
+            margin-bottom: 8px;
+            color: var(--celeste);
+        }
+
+        .trabajo-info p {
+            color: var(--gris);
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        /* REFLEXIÓN FINAL */
+
+        #reflexiones {
+            background: var(--fondo);
+        }
+
+        .reflexiones {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .reflexion {
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            padding: 35px;
+            border-radius: 18px;
+        }
+
+        .comillas {
+            color: var(--celeste);
+            font-size: 55px;
+            line-height: 1;
+        }
+
+        .reflexion p {
+            color: var(--gris);
+            font-size: 16px;
+            margin: 15px 0;
+        }
+
+        .reflexion h3 {
+            color: var(--celeste);
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #040c17;
+            padding: 40px 8%;
+            text-align: center;
+            border-top: 1px solid var(--borde);
+        }
+
+        footer h3 {
+            color: var(--celeste);
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: var(--gris);
+            font-size: 14px;
+        }
+
+        footer .copyright {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #71869f;
+        }
+
+        /* ANIMACIONES */
+
+        .revelar {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .revelar.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1050px) {
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                padding: 20px;
+                background: #071426;
+                flex-direction: column;
+                align-items: flex-start;
+                border-bottom: 1px solid var(--borde);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                font-size: 14px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-visual {
+                display: none;
+            }
+
+            .grid-3,
+            .beneficios {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 580px) {
+            section {
+                padding: 75px 6%;
+            }
+
+            .grid-3,
+            .beneficios {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .reflexion-grupal,
+            .perfil,
+            .reflexion {
+                padding: 23px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVEGACIÓN -->
+<header>
+    <nav>
+        <a href="#inicio" class="logo">COMUNICA<span>SOFT.</span></a>
+
+        <button class="menu-btn" id="menuBtn"
+                aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#importancia">Importancia</a></li>
+            <li><a href="#desarrollo">Beneficios</a></li>
+            <li><a href="#tipos">Tipos</a></li>
+            <li><a href="#equipo">Sobre mí</a></li>
+            <li><a href="#trabajos">Mi trabajo</a></li>
+            <li><a href="#reflexiones">Reflexión</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- 1. PORTADA -->
+<section id="inicio">
+    <div class="contenedor hero">
+
+        <div>
+            <span class="etiqueta">🎓 PROYECTO FORMATIVO SENA</span>
+
+            <h1>
+                Comunicación Asertiva:
+                <span>La Clave del Éxito en el Desarrollo de Software</span>
+            </h1>
+
+            <p>
+                Programar no consiste solamente en escribir código.
+                También significa escuchar, compartir ideas, solucionar
+                problemas y aprender a trabajar con otras personas.
+                Descubre por qué comunicarnos bien puede marcar la
+                diferencia en nuestro futuro profesional.
+            </p>
+
+            <a href="#importancia" class="boton">Ver el proyecto →</a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-icon">💬</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- 2. IMPORTANCIA -->
+<section id="importancia">
+    <div class="contenedor">
+
+        <div class="titulo">
+            <small>01 / Fundamentos</small>
+            <h2>¿Qué es la comunicación y por qué es importante?</h2>
+            <p>Una habilidad que utilizamos todos los días y que también define nuestra forma de trabajar.</p>
+        </div>
+
+        <div class="introduccion">
+            <p>
+                Para mí, comunicarnos es mucho más que hablar o enviar
+                un mensaje. Es compartir lo que pensamos, expresar
+                nuestras ideas, escuchar a los demás y asegurarnos de
+                que estamos entendiendo lo mismo. En nuestra vida diaria,
+                la comunicación nos permite relacionarnos y resolver
+                diferentes situaciones.
+            </p>
+            <br>
+            <p>
+                En el trabajo en equipo es todavía más importante,
+                porque cada persona puede tener una idea diferente.
+                En el desarrollo de software necesitamos comunicarnos
+                constantemente con compañeros, instructores y clientes.
+                Un mensaje mal explicado puede generar errores, retrasos
+                o confusiones en un proyecto. Por eso, aprender a
+                comunicarnos correctamente es tan importante como
+                aprender a programar.
+            </p>
+        </div>
+
+        <div class="grid-3">
+
+            <article class="tarjeta revelar">
+                <div class="icono">👂</div>
+                <h3>Escuchar</h3>
+                <p>
+                    Prestar atención a lo que dicen los demás, sin
+                    interrumpir y tratando de comprender sus ideas.
+                    Escuchar también permite encontrar soluciones
+                    que quizás no habíamos considerado.
+                </p>
+            </article>
+
+            <article class="tarjeta revelar">
+                <div class="icono">🗣️</div>
+                <h3>Expresar</h3>
+                <p>
+                    Compartir nuestras opiniones, dudas y propuestas
+                    de manera clara y respetuosa. No debemos tener
+                    miedo de aportar ideas o reconocer cuando
+                    necesitamos ayuda.
+                </p>
+            </article>
+
+            <article class="tarjeta revelar">
+                <div class="icono">🧠</div>
+                <h3>Entender</h3>
+                <p>
+                    Comprender el mensaje y la situación de la otra
+                    persona. No se trata solamente de escuchar palabras,
+                    sino de interpretar correctamente lo que nos
+                    quieren comunicar.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- 3. BENEFICIOS -->
+<section id="desarrollo">
+    <div class="contenedor">
+
+        <div class="titulo">
+            <small>02 / Aplicación profesional</small>
+            <h2>Comunicación asertiva en el desarrollo de software</h2>
+            <p>
+                Seis beneficios que puedo aplicar cuando trabajo
+                en proyectos tecnológicos.
+            </p>
+        </div>
+
+        <div class="beneficios">
+
+            <article class="tarjeta beneficio revelar">
+                <div class="numero">01</div>
+                <div>
+                    <h3>Claridad en la especificación de requisitos</h3>
+                    <p>
+                        Permite comprender exactamente qué necesita
+                        el cliente antes de comenzar a desarrollar
+                        un sistema.
+                    </p>
+                    <div class="ejemplo">
+                        💡 <strong>Ejemplo:</strong> Cuando el cliente
+                        pide un cambio a última hora, preguntamos qué
+                        necesita, qué debe modificarse y cómo afecta
+                        el proyecto, en lugar de asumir lo que quiere.
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta beneficio revelar">
+                <div class="numero">02</div>
+                <div>
+                    <h3>Colaboración efectiva</h3>
+                    <p>
+                        Ayuda a distribuir responsabilidades, compartir
+                        conocimientos y trabajar de manera organizada.
+                    </p>
+                    <div class="ejemplo">
+                        💡 <strong>Ejemplo:</strong> Si un compañero
+                        desarrolla el backend y otro el frontend,
+                        ambos deben explicar sus avances y ponerse
+                        de acuerdo sobre cómo conectar sus funcionalidades.
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta beneficio revelar">
+                <div class="numero">03</div>
+                <div>
+                    <h3>Resolución de conflictos</h3>
+                    <p>
+                        Nos permite solucionar desacuerdos sin
+                        convertirlos en discusiones personales.
+                    </p>
+                    <div class="ejemplo">
+                        💡 <strong>Ejemplo:</strong> Cuando hay un
+                        error en el código, en lugar de culpar al
+                        compañero, revisamos juntos qué ocurrió y
+                        buscamos la manera de corregirlo.
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta beneficio revelar">
+                <div class="numero">04</div>
+                <div>
+                    <h3>Feedback constructivo</h3>
+                    <p>
+                        Permite dar y recibir opiniones para mejorar
+                        el trabajo sin desmotivar a los demás.
+                    </p>
+                    <div class="ejemplo">
+                        💡 <strong>Ejemplo:</strong> Si una interfaz
+                        tiene errores, podemos decir: "La estructura
+                        está bien, pero podemos mejorar la organización
+                        de los botones".
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta beneficio revelar">
+                <div class="numero">05</div>
+                <div>
+                    <h3>Relación con los clientes</h3>
+                    <p>
+                        Genera confianza y permite explicar aspectos
+                        técnicos utilizando palabras fáciles de entender.
+                    </p>
+                    <div class="ejemplo">
+                        💡 <strong>Ejemplo:</strong> Cuando un cliente
+                        no comprende una funcionalidad, explicamos
+                        su funcionamiento con ejemplos sencillos,
+                        sin utilizar términos técnicos innecesarios.
+                    </div>
+                </div>
+            </article>
+
+            <article class="tarjeta beneficio revelar">
+                <div class="numero">06</div>
+                <div>
+                    <h3>Negociación de plazos y recursos</h3>
+                    <p>
+                        Ayuda a establecer compromisos realistas y
+                        comunicar las dificultades a tiempo.
+                    </p>
+                    <div class="ejemplo">
+                        💡 <strong>Ejemplo:</strong> Cuando sabemos
+                        que no se alcanza a entregar una funcionalidad,
+                        explicamos la situación, proponemos una nueva
+                        fecha y buscamos alternativas.
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- 4. TIPOS DE COMUNICACIÓN -->
+<section id="tipos">
+    <div class="contenedor">
+
+        <div class="titulo">
+            <small>03 / Actividad de formación</small>
+            <h2>Tipos de comunicación y reflexión del reto</h2>
+            <p>
+                Conocer nuestra manera de comunicarnos es el primer
+                paso para mejorar nuestras relaciones.
+            </p>
+        </div>
+
+        <div class="grid-3">
+
+            <article class="tarjeta tipo pasiva revelar">
+                <div class="icono">🤐</div>
+                <h3>Comunicación pasiva</h3>
+                <p>
+                    Ocurre cuando una persona evita expresar lo que
+                    piensa por miedo a generar problemas o incomodar
+                    a los demás.
+                </p>
+                <div class="ejemplo">
+                    <strong>Ejemplo:</strong> Un programador nota
+                    un error en el proyecto, pero no lo menciona
+                    porque piensa que sus compañeros pueden molestarse.
+                </div>
+            </article>
+
+            <article class="tarjeta tipo agresiva revelar">
+                <div class="icono">😠</div>
+                <h3>Comunicación agresiva</h3>
+                <p>
+                    Se presenta cuando expresamos nuestras ideas
+                    de manera irrespetuosa, imponiendo nuestra
+                    opinión y sin considerar a los demás.
+                </p>
+                <div class="ejemplo">
+                    <strong>Ejemplo:</strong> Un integrante dice
+                    que el código de su compañero es malo y que
+                    solamente su manera de programar es correcta.
+                </div>
+            </article>
+
+            <article class="tarjeta tipo asertiva revelar">
+                <div class="icono">🤝</div>
+                <h3>Comunicación asertiva</h3>
+                <p>
+                    Consiste en expresar lo que pensamos y sentimos
+                    con seguridad, pero siempre respetando las
+                    opiniones de los demás.
+                </p>
+                <div class="ejemplo">
+                    <strong>Ejemplo:</strong> Un compañero encuentra
+                    un error y lo comunica con respeto, propone
+                    una solución y escucha otras alternativas.
+                </div>
+            </article>
+
+        </div>
+
+        <div class="reflexion-grupal revelar">
+            <h3>💭 Mi reflexión sobre el reto</h3>
+            <p>
+                Al realizar el reto en formación, aprendí que muchas
+                veces no somos completamente conscientes de la manera
+                en que nos comunicamos. Podemos quedarnos callados
+                para evitar discusiones o expresar nuestras ideas
+                sin pensar en cómo pueden sentirse los demás.
+            </p>
+            <br>
+            <p>
+                Esta actividad me permitió analizar mi comportamiento
+                y entender que siempre hay aspectos que puedo mejorar.
+                Considero que una de mis fortalezas es que me gusta
+                aprender, escuchar diferentes opiniones y aportar
+                cuando tengo algo que puede ayudar. Sin embargo,
+                también entiendo que debo seguir trabajando en la
+                manera de expresar mis ideas y afrontar los desacuerdos.
+            </p>
+            <br>
+            <p>
+                Como aprendiz de Análisis y Desarrollo de Software,
+                comprendí que no basta con saber programar. También
+                necesitamos saber explicar lo que hacemos, pedir
+                ayuda cuando algo se nos dificulta y aceptar
+                recomendaciones. La comunicación asertiva es mejor
+                que la pasiva porque no nos obliga a guardar silencio,
+                y es mejor que la agresiva porque nos permite defender
+                nuestras ideas sin irrespetar a nadie.
+            </p>
+            <br>
+            <p>
+                Mi conclusión es que quiero convertirme en un
+                profesional que no solamente tenga conocimientos
+                tecnológicos, sino que también sepa escuchar,
+                trabajar con otras personas y aportar a un buen
+                ambiente laboral.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 5. PRESENTACIÓN PERSONAL -->
+<section id="equipo">
+    <div class="contenedor">
+
+        <div class="titulo">
+            <small>04 / Presentación personal</small>
+            <h2>Sobre mí</h2>
+            <p>
+                Conoce un poco sobre mi formación, mis intereses
+                y lo que quiero aportar como futuro tecnólogo.
+            </p>
+        </div>
+
+        <div class="perfil-contenedor">
+            <article class="perfil revelar">
+
+                <div class="avatar">👨‍💻</div>
+
+                <h3>José Ismael Díaz Vidarte</h3>
+
+                <div class="datos">
+                    <span class="dato">🎂 18 años</span>
+                    <span class="dato">📍 Medellín, Colombia</span>
+                    <span class="dato">🎓 Aprendiz SENA</span>
+                </div>
+
+                <span class="rol">Desarrollador de software en formación</span>
+
+                <p>
+                    Soy bachiller técnico en Sistemas Teleinformática
+                    y actualmente soy aprendiz del SENA en el programa
+                    de Análisis y Desarrollo de Software.
+                </p>
+                <br>
+                <p>
+                    Me considero una persona que aprende rápido,
+                    le gusta asumir responsabilidades y tiene
+                    facilidad para trabajar con otras personas.
+                    Me interesan la tecnología, la programación
+                    y descubrir nuevas herramientas.
+                </p>
+                <br>
+                <p>
+                    Me gusta aportar ideas, asumir retos y buscar
+                    soluciones cuando se presentan dificultades.
+                    Considero que el liderazgo, la empatía y las
+                    ganas de aprender son cualidades importantes
+                    para crecer tanto personal como profesionalmente.
+                </p>
+
+            </article>
+        </div>
+
+    </div>
+</section>
+
+<!-- 6. EVIDENCIA -->
+<section id="trabajos">
+    <div class="contenedor">
+
+        <div class="titulo">
+            <small>05 / Evidencia de aprendizaje</small>
+            <h2>Mi trabajo</h2>
+            <p>
+                Espacio destinado para presentar una evidencia
+                desarrollada durante mi proceso de formación.
+            </p>
+        </div>
+
+        <div class="portafolio">
+
+            <article class="trabajo revelar">
+
+                <div class="trabajo-img">💻</div>
+
+                <div class="trabajo-info">
+                    <h3>Proyecto de Comunicación Asertiva</h3>
+
+                    <p>
+                        <strong>Aprendiz:</strong>
+                        José Ismael Díaz Vidarte
+                    </p>
+
+                    <p>
+                        Desarrollo de una página web educativa
+                        sobre la importancia de la comunicación
+                        asertiva en el desempeño del tecnólogo
+                        en Análisis y Desarrollo de Software.
+                    </p>
+
+                    <a href="https://drive.google.com/file/d/1oBcxVSUvQChOFKo6LRYGdMgroaTn7Rq2/view?usp=classroom_web&authuser=0"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="boton">
+                        La Sapa Caramelo ↗
+                    </a>
+                     <a href="https://drive.google.com/file/d/1ZwFpru_XgEjRy4wmwhM-cUb7SoT0niq1/view?usp=classroom_web&authuser=0"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="boton">
+                         tipos de comunicacion ↗
+                    </a>
+                     <a href="https://drive.google.com/file/d/1g-I0ml07R6vk7KvK9rufaF3PHsbdd2Sj/view?usp=classroom_web&authuser=0"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="boton">
+                        presentacion_fatica ↗
+                    </a>
+                    <a href="https://drive.google.com/file/d/1uzvVefB5Y43DQTtL24TQGwfYyBITEDue/view?usp=classroom_web&authuser=0"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="boton">
+                         reflexion_pelicula ↗
+                    </a>
+
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- 7. REFLEXIÓN FINAL -->
+<section id="reflexiones">
+    <div class="contenedor">
+
+        <div class="titulo">
+            <small>06 / Aprendizaje personal</small>
+            <h2>Mi reflexión final</h2>
+            <p>
+                Lo que me llevo de la competencia de Comunicaciones
+                al finalizar el trimestre.
+            </p>
+        </div>
+
+        <div class="reflexiones">
+
+            <article class="reflexion revelar">
+
+                <div class="comillas">“</div>
+
+                <p>
+                    Durante esta competencia aprendí que comunicarse
+                    bien es una habilidad que va mucho más allá de
+                    saber hablar. Entendí la importancia de escuchar,
+                    expresar mis ideas con respeto y saber cómo
+                    relacionarme con diferentes personas.
+                </p>
+
+                <p>
+                    Algo que considero importante es que, como futuro
+                    desarrollador de software, no puedo enfocarme
+                    únicamente en aprender lenguajes de programación
+                    o herramientas tecnológicas. También debo aprender
+                    a explicar mis ideas, trabajar en equipo y aceptar
+                    que otras personas pueden tener mejores propuestas
+                    o diferentes formas de solucionar un problema.
+                </p>
+
+                <p>
+                    Personalmente, esta competencia me ayudó a valorar
+                    más la empatía, el respeto y la responsabilidad
+                    al momento de comunicarme. Sé que todavía tengo
+                    cosas por mejorar, pero quiero seguir desarrollando
+                    estas habilidades porque estoy convencido de que
+                    serán importantes en mi vida laboral y personal.
+                </p>
+
+                <p>
+                    Me quedo con una enseñanza: un buen profesional
+                    no es solamente quien sabe hacer las cosas,
+                    sino también quien sabe compartir sus conocimientos,
+                    escuchar a los demás y construir soluciones
+                    junto a otras personas.
+                </p>
+
+                <h3>José Ismael Díaz Vidarte</h3>
+                <small>Aprendiz de Análisis y Desarrollo de Software - SENA</small>
+
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- 8. PIE DE PÁGINA -->
+<footer>
+    <div class="contenedor">
+
+        <h3>COMUNICA<span style="color:white">SOFT.</span></h3>
+
+        <p>
+            Proyecto individual realizado por
+            <strong>José Ismael Díaz Vidarte</strong>
+        </p>
+
+        <p>
+            SENA - Análisis y Desarrollo de Software
+            - Trimestre [3/2026]
+        </p>
+
+        <p class="copyright">
+            Formación en Comunicaciones | 2026
+            <br>
+            Aprendiendo a comunicar, creciendo como profesional.
+        </p>
+
+    </div>
+</footer>
+
+<script>
+
+    // MENÚ RESPONSIVE
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+
+        navLinks.classList.toggle("active");
+
+        const abierto = navLinks.classList.contains("active");
+
+        menuBtn.textContent = abierto ? "✕" : "☰";
+
+        menuBtn.setAttribute("aria-expanded", abierto);
+
+    });
+
+    // CERRAR MENÚ AL SELECCIONAR UNA SECCIÓN
+
+    document.querySelectorAll(".nav-links a").forEach(enlace => {
+
+        enlace.addEventListener("click", () => {
+
+            navLinks.classList.remove("active");
+
+            menuBtn.textContent = "☰";
+
+            menuBtn.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+    // ANIMACIONES AL HACER SCROLL
+
+    const elementos = document.querySelectorAll(".revelar");
+
+    const observador = new IntersectionObserver((entradas) => {
+
+        entradas.forEach(entrada => {
+
+            if (entrada.isIntersecting) {
+
+                entrada.target.classList.add("visible");
+
+                observador.unobserve(entrada.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    elementos.forEach(elemento => {
+
+        observador.observe(elemento);
+
+    });
+
+</script>
+
+</body>
+</html>
