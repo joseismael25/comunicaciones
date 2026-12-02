@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Proyecto sobre la comunicación asertiva, sus pilares, formas, tipos, funciones y modelos de comunicación.">
-    <title>COMUNICASOFT | Comunicación asertiva</title>
+    <meta name="description" content="COMUNICASOFT: proyecto sobre comunicación funcional, comunicación asertiva y su aplicación en la vida cotidiana.">
+    <title>COMUNICASOFT | Comunicación funcional</title>
 
     <style>
         :root {
@@ -76,13 +76,13 @@
 
         .menu {
             display: flex;
-            gap: 25px;
+            gap: 17px;
             list-style: none;
         }
 
         .menu a {
             color: var(--gris);
-            font-size: 14px;
+            font-size: 13px;
             transition: 0.3s;
         }
 
@@ -112,7 +112,7 @@
         }
 
         .portada-contenido {
-            max-width: 800px;
+            max-width: 850px;
         }
 
         .etiqueta {
@@ -139,7 +139,7 @@
         .portada p {
             color: var(--gris);
             font-size: 18px;
-            max-width: 700px;
+            max-width: 720px;
             margin-bottom: 30px;
         }
 
@@ -147,10 +147,13 @@
             display: inline-block;
             background: var(--celeste);
             color: #071426;
-            padding: 12px 25px;
+            padding: 11px 22px;
             border-radius: 8px;
             font-weight: bold;
+            font-size: 14px;
             transition: 0.3s;
+            border: none;
+            cursor: pointer;
         }
 
         .boton:hover {
@@ -161,7 +164,7 @@
         /* SECCIONES */
 
         section {
-            padding: 90px 0;
+            padding: 85px 0;
             scroll-margin-top: 75px;
         }
 
@@ -171,7 +174,7 @@
 
         .encabezado {
             text-align: center;
-            margin-bottom: 45px;
+            margin-bottom: 40px;
         }
 
         .encabezado small {
@@ -182,13 +185,13 @@
         }
 
         .encabezado h2 {
-            font-size: clamp(28px, 4vw, 40px);
+            font-size: clamp(27px, 4vw, 39px);
             margin: 10px 0;
         }
 
         .encabezado p {
             color: var(--gris);
-            max-width: 750px;
+            max-width: 780px;
             margin: auto;
         }
 
@@ -207,7 +210,7 @@
 
         .tarjeta {
             background: var(--tarjeta);
-            padding: 27px;
+            padding: 26px;
             border: 1px solid var(--borde);
             border-radius: 15px;
             transition: 0.3s;
@@ -244,9 +247,9 @@
         .destacado {
             background: rgba(56, 189, 248, 0.08);
             border-left: 4px solid var(--celeste);
-            padding: 22px;
+            padding: 20px;
             border-radius: 8px;
-            margin-top: 30px;
+            margin-top: 22px;
             color: var(--gris);
         }
 
@@ -261,12 +264,6 @@
             align-items: stretch;
         }
 
-        .subtitulo {
-            color: var(--celeste-claro);
-            font-size: 23px;
-            margin-bottom: 15px;
-        }
-
         .lista {
             padding-left: 22px;
             color: var(--gris);
@@ -276,7 +273,7 @@
             margin-bottom: 10px;
         }
 
-        /* TABLA */
+        /* TABLAS */
 
         .tabla-contenedor {
             overflow-x: auto;
@@ -293,7 +290,7 @@
         }
 
         th, td {
-            padding: 16px;
+            padding: 15px;
             text-align: left;
             border-bottom: 1px solid var(--borde);
         }
@@ -322,6 +319,10 @@
             margin-bottom: 15px;
         }
 
+        .modelo p {
+            color: var(--gris);
+        }
+
         .flujo {
             display: flex;
             flex-wrap: wrap;
@@ -345,28 +346,14 @@
             font-size: 20px;
         }
 
-        /* REFLEXIÓN */
+        /* TRABAJOS */
 
-        .reflexion {
-            max-width: 850px;
-            margin: auto;
-            background: var(--tarjeta);
-            border: 1px solid var(--borde);
-            border-radius: 15px;
-            padding: 35px;
+        .trabajo-enlace {
+            display: inline-block;
+            margin-top: 18px;
         }
 
-        .reflexion p {
-            color: var(--gris);
-            margin-bottom: 18px;
-        }
-
-        .reflexion h3 {
-            color: var(--celeste);
-            margin-bottom: 15px;
-        }
-
-        /* SOBRE MÍ */
+        /* PERFIL */
 
         .perfil {
             max-width: 800px;
@@ -398,6 +385,27 @@
 
         .perfil p {
             color: var(--gris);
+        }
+
+        /* REFLEXIÓN */
+
+        .reflexion {
+            max-width: 850px;
+            margin: auto;
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            border-radius: 15px;
+            padding: 35px;
+        }
+
+        .reflexion p {
+            color: var(--gris);
+            margin-bottom: 18px;
+        }
+
+        .reflexion h3 {
+            color: var(--celeste);
+            margin-bottom: 15px;
         }
 
         /* PIE DE PÁGINA */
@@ -433,17 +441,17 @@
 
         /* RESPONSIVE */
 
-        @media (max-width: 850px) {
+        @media (max-width: 1050px) {
             .menu {
-                gap: 13px;
+                gap: 10px;
             }
 
             .menu a {
-                font-size: 12px;
+                font-size: 11px;
             }
         }
 
-        @media (max-width: 700px) {
+        @media (max-width: 800px) {
             .menu-btn {
                 display: block;
             }
@@ -458,6 +466,8 @@
                 background: #071426;
                 padding: 20px 5%;
                 border-bottom: 1px solid var(--borde);
+                max-height: 75vh;
+                overflow-y: auto;
             }
 
             .menu.activo {
@@ -471,9 +481,11 @@
             .dos-columnas {
                 grid-template-columns: 1fr;
             }
+        }
 
+        @media (max-width: 600px) {
             section {
-                padding: 70px 0;
+                padding: 65px 0;
             }
 
             .portada {
@@ -506,95 +518,123 @@
 
 <body>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
+    <!-- MENÚ -->
     <header>
         <nav class="contenedor">
-            <a href="#inicio" class="logo">COMUNICA<span>SOFT</span></a>
 
-            <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+            <a href="#inicio" class="logo">
+                COMUNICA<span>SOFT</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Abrir menú" aria-expanded="false">
                 ☰
             </button>
 
             <ul class="menu" id="menu">
                 <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#introduccion">Introducción</a></li>
                 <li><a href="#pilares">Pilares</a></li>
-                <li><a href="#tipos">Tipos</a></li>
-                <li><a href="#formas">Formas</a></li>
+                <li><a href="#tipos">Estilos</a></li>
+                <li><a href="#formas">Forma y tipo</a></li>
+                <li><a href="#funcionalidad">Funcionalidad</a></li>
                 <li><a href="#no-verbal">No verbal</a></li>
                 <li><a href="#funciones">Funciones</a></li>
                 <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#mis-trabajos">Mis trabajos</a></li>
                 <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#reflexion">Reflexión</a></li>
             </ul>
+
         </nav>
     </header>
 
-    <!-- PORTADA -->
     <main>
+
+        <!-- PORTADA -->
         <section class="portada" id="inicio">
             <div class="contenedor portada-contenido revelar">
-                <span class="etiqueta">Proyecto de Comunicaciones · SENA ADS</span>
+
+                <span class="etiqueta">
+                    Proyecto de Comunicaciones · SENA ADS
+                </span>
 
                 <h1>
                     El poder de una
-                    <span>comunicación asertiva</span>
+                    <span>comunicación funcional</span>
                 </h1>
 
                 <p>
-                    Comunicarnos no consiste solamente en hablar. También significa
-                    escuchar, comprender, expresar nuestras ideas y reconocer que
-                    cada persona tiene una manera diferente de pensar y sentir.
+                    Comunicarnos no consiste solamente en hablar.
+                    También significa escuchar, comprender, expresar nuestras
+                    ideas y utilizar el lenguaje de manera adecuada según
+                    cada situación de la vida.
                 </p>
 
-                <a href="#introduccion" class="boton">Explorar contenido</a>
+                <a href="#introduccion" class="boton">
+                    Explorar contenido
+                </a>
+
             </div>
         </section>
 
         <!-- INTRODUCCIÓN -->
         <section id="introduccion">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Introducción</small>
-                    <h2>¿Qué es la comunicación asertiva?</h2>
-                    <p>Una habilidad necesaria para relacionarnos de una mejor manera.</p>
+                    <h2>¿Qué es la comunicación funcional?</h2>
+                    <p>
+                        Comunicarnos con un propósito y lograr que nuestros
+                        mensajes cumplan su función.
+                    </p>
                 </div>
 
                 <p class="introduccion">
-                    La comunicación asertiva es la capacidad de expresar pensamientos,
-                    opiniones, sentimientos y necesidades de forma clara, directa y
-                    respetuosa, sin agredir a los demás ni permitir que pasen por encima
-                    de nuestros propios derechos. No se trata de imponer lo que pensamos,
-                    sino de encontrar una manera adecuada de comunicarnos, incluso cuando
-                    existen diferencias o desacuerdos.
+                    La comunicación funcional es el uso de la comunicación
+                    para expresar necesidades, transmitir información,
+                    compartir pensamientos, manifestar emociones, establecer
+                    relaciones y conseguir determinados propósitos en
+                    diferentes situaciones. Su importancia está en que no
+                    basta con transmitir un mensaje: también es necesario
+                    que sea comprensible, adecuado al contexto y útil para
+                    quienes participan en la interacción.
                 </p>
 
                 <div class="destacado">
-                    <strong>Idea principal:</strong> ser asertivo no significa tener
-                    siempre la razón, sino saber expresar lo que pensamos y sentimos
-                    respetando también lo que los demás tienen para decir.
+                    <strong>Idea principal:</strong> una comunicación es
+                    funcional cuando permite que las personas comprendan
+                    lo que se quiere expresar y puedan responder o actuar
+                    de acuerdo con la situación.
                 </div>
+
             </div>
         </section>
 
-        <!-- LOS CUATRO PILARES -->
+        <!-- CUATRO PILARES -->
         <section class="fondo-alterno" id="pilares">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Fundamentos</small>
                     <h2>Los cuatro pilares de la comunicación asertiva</h2>
                     <p>
-                        Son principios que ayudan a construir conversaciones más
-                        respetuosas, sinceras y comprensibles.
+                        Principios que permiten construir interacciones
+                        más claras, respetuosas y efectivas.
                     </p>
                 </div>
 
                 <div class="tarjetas">
+
                     <article class="tarjeta">
                         <div class="icono">🤝</div>
                         <h3>1. Respeto</h3>
                         <p>
-                            Consiste en reconocer que todas las personas tienen derecho
-                            a pensar, sentir y opinar de manera diferente. Implica evitar
-                            insultos, burlas, humillaciones o imposiciones.
+                            Consiste en reconocer que todas las personas
+                            tienen derecho a pensar, sentir y opinar de
+                            manera diferente. Implica evitar insultos,
+                            burlas, humillaciones e imposiciones.
                         </p>
                     </article>
 
@@ -602,9 +642,10 @@
                         <div class="icono">❤️</div>
                         <h3>2. Empatía</h3>
                         <p>
-                            Es la capacidad de ponerse en el lugar de otra persona e
-                            intentar comprender lo que siente o piensa, aunque no
-                            estemos de acuerdo con ella.
+                            Es la capacidad de ponerse en el lugar de
+                            otra persona e intentar comprender sus
+                            sentimientos, pensamientos y necesidades,
+                            aunque no estemos de acuerdo con ella.
                         </p>
                     </article>
 
@@ -612,9 +653,10 @@
                         <div class="icono">👂</div>
                         <h3>3. Escucha activa</h3>
                         <p>
-                            Significa prestar verdadera atención, no interrumpir,
-                            observar y hacer preguntas para comprender el mensaje
-                            antes de responder.
+                            Significa prestar verdadera atención,
+                            evitar interrupciones, observar y realizar
+                            preguntas para comprender el mensaje antes
+                            de responder.
                         </p>
                     </article>
 
@@ -622,46 +664,53 @@
                         <div class="icono">💬</div>
                         <h3>4. Claridad y honestidad</h3>
                         <p>
-                            Consiste en expresar lo que pensamos y sentimos de manera
-                            sincera, directa y comprensible, evitando mensajes confusos
+                            Consiste en expresar lo que pensamos y
+                            sentimos de forma sincera, directa y
+                            comprensible, evitando mensajes confusos
                             o engañosos.
                         </p>
                     </article>
+
                 </div>
+
             </div>
         </section>
 
-        <!-- TIPOS Y ESTILOS -->
+        <!-- ESTILOS DE COMUNICACIÓN -->
         <section id="tipos">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Maneras de expresarnos</small>
-                    <h2>Tipos y estilos de comunicación</h2>
+                    <h2>Estilos de comunicación</h2>
                     <p>
-                        La manera en que expresamos nuestras ideas influye en cómo
-                        nos relacionamos con otras personas.
+                        La actitud con la que transmitimos nuestros
+                        mensajes influye en nuestras relaciones.
                     </p>
                 </div>
 
                 <p class="introduccion">
-                    Los estilos de comunicación describen la actitud que adoptamos
-                    al expresar nuestras opiniones, necesidades y emociones.
-                    Algunos permiten construir relaciones sanas, mientras que otros
-                    pueden generar conflictos o malentendidos.
+                    Los estilos de comunicación describen la manera en
+                    que una persona expresa sus opiniones, necesidades
+                    y emociones. Dependiendo del comportamiento que adopte,
+                    puede facilitar el entendimiento o generar conflictos.
                 </p>
 
                 <div class="tarjetas">
+
                     <article class="tarjeta">
                         <div class="icono">🌿</div>
                         <h3>Comunicación asertiva</h3>
                         <p>
-                            Permite expresar lo que pensamos y sentimos con seguridad,
-                            sinceridad y respeto. Defiende nuestros derechos sin
-                            perjudicar los de los demás.
+                            Permite expresar lo que pensamos y sentimos
+                            con seguridad, sinceridad y respeto.
+                            Defiende nuestros derechos sin perjudicar
+                            los de los demás.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "Entiendo tu opinión, pero
-                            pienso diferente y quisiera explicarte mi punto de vista".
+                            <strong>Ejemplo:</strong> "Entiendo tu opinión,
+                            pero pienso diferente y quisiera explicarte
+                            mi punto de vista".
                         </div>
                     </article>
 
@@ -669,14 +718,15 @@
                         <div class="icono">🤐</div>
                         <h3>Comunicación pasiva</h3>
                         <p>
-                            Ocurre cuando una persona evita expresar sus opiniones
-                            o necesidades por miedo a generar conflictos, molestar
-                            a alguien o ser rechazada. Puede terminar aceptando
-                            situaciones con las que no está de acuerdo.
+                            Ocurre cuando una persona evita expresar
+                            sus opiniones o necesidades por miedo
+                            a generar conflictos, molestar a alguien
+                            o ser rechazada.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "No importa, hagamos lo que
-                            tú quieras", aunque realmente no esté de acuerdo.
+                            <strong>Ejemplo:</strong> "No importa,
+                            hagamos lo que tú quieras", aunque
+                            realmente no esté de acuerdo.
                         </div>
                     </article>
 
@@ -684,115 +734,121 @@
                         <div class="icono">⚡</div>
                         <h3>Comunicación agresiva</h3>
                         <p>
-                            Se presenta cuando una persona expresa sus ideas de forma
-                            dominante, hostil o intimidante, sin respetar los
-                            sentimientos ni las opiniones de los demás.
+                            Se presenta cuando una persona expresa
+                            sus ideas de forma dominante, hostil
+                            o intimidante, sin respetar las opiniones
+                            y sentimientos de los demás.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "¡Se hace lo que yo digo
-                            y no quiero escuchar más!".
+                            <strong>Ejemplo:</strong> "¡Se hace lo que
+                            yo digo y no quiero escuchar más!".
                         </div>
                     </article>
 
-                    
-<article class="tarjeta">
-    <div class="icono">🎭</div>
-    <h3>Comunicación pasivo-agresiva</h3>
-    <p>
-        Se caracteriza por expresar el enojo, la inconformidad o el desacuerdo
-        de manera indirecta. La persona evita comunicar claramente lo que
-        siente y puede recurrir a indirectas, sarcasmos o silencios intencionales.
-    </p>
-    <div class="destacado">
-        <strong>Ejemplo:</strong> "Tranquilo, haz lo que quieras",
-        aunque realmente esté molesto por la decisión.
-    </div>
-</article>
+                    <article class="tarjeta">
+                        <div class="icono">🎭</div>
+                        <h3>Comunicación pasivo-agresiva</h3>
+                        <p>
+                            Consiste en expresar el enojo o desacuerdo
+                            de manera indirecta. La persona puede utilizar
+                            sarcasmos, indirectas, silencios intencionales
+                            o comportamientos de rechazo.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "Tranquilo,
+                            haz lo que quieras", aunque realmente
+                            esté molesto por la decisión.
+                        </div>
+                    </article>
 
-<article class="tarjeta">
-    <div class="icono">⚠️</div>
-    <h3>Comunicación agresivo-pasiva</h3>
-    <p>
-        Es una denominación que también se utiliza para describir el
-        comportamiento pasivo-agresivo. La persona puede alternar entre
-        respuestas hostiles y actitudes indirectas para manifestar su
-        inconformidad, sin expresar abiertamente lo que le molesta.
-    </p>
-    <div class="destacado">
-        <strong>Ejemplo:</strong> "¡Haz lo que quieras, a mí me da igual!",
-        acompañado de gestos de molestia y posteriormente de indiferencia.
-    </div>
-</article>
+                    <article class="tarjeta">
+                        <div class="icono">⚠️</div>
+                        <h3>Comunicación agresivo-pasiva</h3>
+                        <p>
+                            Es otra denominación utilizada para describir
+                            el comportamiento pasivo-agresivo. Puede
+                            manifestarse mediante respuestas hostiles,
+                            indirectas y actitudes de indiferencia
+                            para demostrar inconformidad.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "¡Haz lo que quieras,
+                            a mí me da igual!", acompañado de gestos
+                            de molestia y posteriormente de indiferencia.
+                        </div>
+                    </article>
 
                 </div>
 
                 <div class="destacado">
-                    <strong>Una aclaración importante:</strong> "agresivo-pasiva"
-                    suele ser otra forma de nombrar la comunicación pasivo-agresiva.
-                    No se considera normalmente un quinto estilo diferente.
-                    Lo importante es reconocer que en este comportamiento el
-                    desacuerdo se expresa indirectamente, en lugar de hablarlo
-                    de manera clara.
+                    <strong>Aclaración:</strong> comunicación pasivo-agresiva
+                    y agresivo-pasiva suelen ser dos nombres para el mismo
+                    estilo, no dos categorías independientes.
                 </div>
+
             </div>
         </section>
 
-        <!-- FORMAS DE COMUNICACIÓN -->
+        <!-- FORMA, TIPO Y ESTILO -->
         <section class="fondo-alterno" id="formas">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
-                    <small>Cómo transmitimos los mensajes</small>
+                    <small>Organización de la comunicación</small>
                     <h2>Forma, tipo y estilo de comunicación</h2>
                     <p>
-                        Toda situación comunicativa puede analizarse teniendo
-                        en cuenta estos tres aspectos.
+                        Tres aspectos que permiten identificar cómo se
+                        transmite un mensaje, entre quiénes ocurre y
+                        con qué actitud se expresa.
                     </p>
                 </div>
 
                 <div class="tarjetas">
+
                     <article class="tarjeta">
                         <div class="icono">📝</div>
                         <h3>1. Forma: ¿cómo se transmite?</h3>
                         <p>
-                            Se refiere al medio o manera en que se expresa un mensaje.
-                            Puede ser:
+                            Se refiere a la manera o medio por el que
+                            se expresa un mensaje.
                         </p>
                         <ul>
                             <li><strong>Oral:</strong> mediante palabras habladas.</li>
                             <li><strong>Escrita:</strong> mediante textos, cartas o mensajes.</li>
-                            <li><strong>Gestual o visual:</strong> mediante gestos, imágenes y señales.</li>
+                            <li><strong>No verbal:</strong> mediante gestos, posturas, imágenes y señales.</li>
                         </ul>
-                        <p>
-                            <strong>Ejemplo:</strong> explicar algo en persona,
-                            escribir un mensaje o utilizar una señal de tránsito.
-                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> explicar algo
+                            personalmente, escribir un mensaje o
+                            utilizar una señal de tránsito.
+                        </div>
                     </article>
 
                     <article class="tarjeta">
                         <div class="icono">👥</div>
                         <h3>2. Tipo: ¿entre quiénes ocurre?</h3>
                         <p>
-                            Se refiere a los participantes y al contexto en el que
-                            se desarrolla la comunicación.
+                            Se refiere a los participantes y al alcance
+                            de la interacción comunicativa.
                         </p>
                         <ul>
                             <li><strong>Intrapersonal:</strong> diálogo con uno mismo.</li>
-                            <li><strong>Interpersonal:</strong> entre dos personas.</li>
-                            <li><strong>Grupal:</strong> entre varios integrantes de un grupo.</li>
+                            <li><strong>Interpersonal:</strong> entre dos o más personas.</li>
+                            <li><strong>Grupal:</strong> entre integrantes de un grupo.</li>
                             <li><strong>Masiva:</strong> dirigida a un público amplio mediante medios de comunicación.</li>
                         </ul>
-                        <p>
+                        <div class="destacado">
                             <strong>Ejemplo:</strong> reflexionar personalmente,
                             conversar con un amigo o escuchar una noticia.
-                        </p>
+                        </div>
                     </article>
 
                     <article class="tarjeta">
                         <div class="icono">🗣️</div>
                         <h3>3. Estilo: ¿con qué actitud se comunica?</h3>
                         <p>
-                            Describe la forma de comportarse al expresar un mensaje
-                            y relacionarse con los demás.
+                            Describe el comportamiento que adoptamos
+                            al expresar nuestros pensamientos y emociones.
                         </p>
                         <ul>
                             <li><strong>Asertivo:</strong> claro y respetuoso.</li>
@@ -800,58 +856,244 @@
                             <li><strong>Agresivo:</strong> impone sus ideas.</li>
                             <li><strong>Pasivo-agresivo:</strong> expresa el desacuerdo indirectamente.</li>
                         </ul>
-                        <p>
-                            <strong>Ejemplo:</strong> expresar una inconformidad
-                            tranquilamente o hacerlo mediante insultos e indirectas.
-                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> expresar una
+                            inconformidad tranquilamente o hacerlo
+                            mediante insultos e indirectas.
+                        </div>
                     </article>
+
                 </div>
 
                 <div class="destacado">
-                    <strong>Para entenderlo mejor:</strong> una persona puede enviar
-                    un mensaje escrito (forma), a un compañero (tipo interpersonal)
-                    y hacerlo de manera asertiva (estilo). Los tres aspectos pueden
-                    estar presentes en una misma conversación.
+                    <strong>Para entenderlo mejor:</strong> una persona
+                    puede enviar un mensaje escrito (forma), a un compañero
+                    (tipo interpersonal) y hacerlo de manera asertiva
+                    (estilo). Los tres aspectos pueden estar presentes
+                    en una misma situación.
                 </div>
+
             </div>
         </section>
 
-        <!-- COMUNICACIÓN NO VERBAL -->
-        <section id="no-verbal">
+        <!-- COMUNICACIÓN FUNCIONAL -->
+        <section id="funcionalidad">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
-                    <small>Más allá de las palabras</small>
-                    <h2>Comunicación no verbal</h2>
+                    <small>Aplicación y propósito</small>
+                    <h2>Funciones de la comunicación en la vida cotidiana</h2>
                     <p>
-                        Nuestro cuerpo, los gestos y hasta el silencio pueden
-                        transmitir información.
+                        Nos comunicamos porque tenemos necesidades,
+                        objetivos y propósitos diferentes.
                     </p>
                 </div>
 
                 <p class="introduccion">
-                    La comunicación no verbal es aquella que transmite mensajes
-                    sin depender directamente de las palabras. A través de los
-                    movimientos, expresiones faciales, posturas, miradas y otros
-                    elementos podemos expresar emociones, actitudes e intenciones.
-                    Puede complementar, reforzar o incluso contradecir lo que decimos.
+                    Desde un enfoque funcional, la comunicación se entiende
+                    como una herramienta que utilizamos para realizar
+                    diferentes acciones en nuestra vida. No siempre
+                    hablamos con el mismo propósito: a veces queremos
+                    informar, otras veces expresar emociones, pedir ayuda,
+                    convencer, establecer relaciones o resolver problemas.
                 </p>
 
                 <div class="tarjetas">
+
                     <article class="tarjeta">
-                        <div class="icono">🙂</div>
-                        <h3>Expresiones faciales</h3>
+                        <div class="icono">📢</div>
+                        <h3>Informar</h3>
                         <p>
-                            Los movimientos del rostro pueden reflejar emociones
-                            como alegría, tristeza, sorpresa, miedo o enojo.
+                            Permite compartir datos, noticias y conocimientos
+                            para que otras personas conozcan una situación
+                            o comprendan un acontecimiento.
                         </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> informar a un familiar
+                            que llegarás más tarde de lo esperado.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">❤️</div>
+                        <h3>Expresar emociones</h3>
+                        <p>
+                            Nos ayuda a manifestar sentimientos, preocupaciones,
+                            alegrías, tristezas y experiencias personales.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> contarle a alguien
+                            que estamos pasando por un momento difícil.
+                        </div>
                     </article>
 
                     <article class="tarjeta">
                         <div class="icono">🙋</div>
+                        <h3>Solicitar y orientar</h3>
+                        <p>
+                            Sirve para realizar peticiones, dar instrucciones,
+                            pedir colaboración y orientar las acciones de
+                            otras personas.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> pedir ayuda para
+                            solucionar un problema.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🤝</div>
+                        <h3>Relacionarnos</h3>
+                        <p>
+                            Facilita establecer vínculos, compartir experiencias,
+                            conocer personas y mantener relaciones sociales.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> conversar con un amigo
+                            para fortalecer la amistad.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">⚖️</div>
+                        <h3>Resolver conflictos</h3>
+                        <p>
+                            Permite expresar desacuerdos, escuchar diferentes
+                            puntos de vista y encontrar soluciones mediante
+                            el diálogo.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> conversar con alguien
+                            para solucionar un malentendido.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">💡</div>
+                        <h3>Convencer y argumentar</h3>
+                        <p>
+                            Se utiliza para defender una opinión, presentar
+                            razones e intentar que otras personas comprendan
+                            nuestro punto de vista.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> explicar por qué
+                            consideramos que una decisión es conveniente.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">📚</div>
+                        <h3>Enseñar y aprender</h3>
+                        <p>
+                            Hace posible compartir conocimientos, resolver
+                            dudas, explicar procedimientos y adquirir
+                            nuevas habilidades.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> enseñarle a otra persona
+                            cómo utilizar una herramienta.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🎯</div>
+                        <h3>Coordinar acciones</h3>
+                        <p>
+                            Ayuda a organizar actividades, distribuir tareas,
+                            establecer acuerdos y trabajar con otras personas
+                            hacia un objetivo común.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> organizar con un grupo
+                            las actividades de un proyecto.
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="destacado">
+                    <strong>Conclusión:</strong> la comunicación es funcional
+                    cuando cumple un propósito dentro de una situación.
+                    Su efectividad depende de que el mensaje sea comprensible
+                    y permita una interacción adecuada.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COMUNICACIÓN NO VERBAL -->
+        <section class="fondo-alterno" id="no-verbal">
+            <div class="contenedor revelar">
+
+                <div class="encabezado">
+                    <small>Más allá de las palabras</small>
+                    <h2>Comunicación verbal y no verbal</h2>
+                    <p>
+                        Existen diferentes maneras de transmitir información,
+                        expresar emociones y relacionarnos.
+                    </p>
+                </div>
+
+                <div class="dos-columnas">
+
+                    <article class="tarjeta">
+                        <div class="icono">💬</div>
+                        <h3>Comunicación verbal</h3>
+                        <p>
+                            Utiliza palabras para transmitir ideas,
+                            información, sentimientos y opiniones.
+                            Puede realizarse de forma oral o escrita.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplos:</strong> una conversación,
+                            una llamada, una carta o un mensaje de texto.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🙋</div>
+                        <h3>Comunicación no verbal</h3>
+                        <p>
+                            Transmite información sin depender directamente
+                            de las palabras. Incluye movimientos, expresiones,
+                            posturas, miradas y características de la voz.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplos:</strong> una sonrisa,
+                            un saludo con la mano o una mirada de sorpresa.
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="encabezado" style="margin-top: 50px;">
+                    <h2>Elementos de la comunicación no verbal</h2>
+                    <p>
+                        Nuestro cuerpo y comportamiento también forman
+                        parte de lo que comunicamos.
+                    </p>
+                </div>
+
+                <div class="tarjetas">
+
+                    <article class="tarjeta">
+                        <div class="icono">🙂</div>
+                        <h3>Expresiones faciales</h3>
+                        <p>
+                            Los movimientos del rostro pueden reflejar
+                            emociones como alegría, tristeza, sorpresa,
+                            miedo o enojo.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🙌</div>
                         <h3>Gestos y movimientos</h3>
                         <p>
-                            Los movimientos de las manos, brazos y cabeza ayudan
-                            a acompañar una explicación o expresar una reacción.
+                            Los movimientos de las manos, brazos y cabeza
+                            ayudan a acompañar una explicación o expresar
+                            una reacción.
                         </p>
                     </article>
 
@@ -859,8 +1101,9 @@
                         <div class="icono">👀</div>
                         <h3>Contacto visual</h3>
                         <p>
-                            La mirada puede demostrar atención, interés o incomodidad.
-                            Su significado también depende de la cultura y la situación.
+                            La mirada puede demostrar atención, interés
+                            o incomodidad. Su significado depende también
+                            del contexto y la cultura.
                         </p>
                     </article>
 
@@ -868,8 +1111,9 @@
                         <div class="icono">🧍</div>
                         <h3>Postura corporal</h3>
                         <p>
-                            La manera de sentarnos, pararnos o movernos puede
-                            transmitir seguridad, cansancio, interés o tensión.
+                            La manera de sentarnos, pararnos o movernos
+                            puede transmitir seguridad, cansancio,
+                            interés o tensión.
                         </p>
                     </article>
 
@@ -877,8 +1121,9 @@
                         <div class="icono">📏</div>
                         <h3>Proxémica</h3>
                         <p>
-                            Estudia cómo utilizamos el espacio y la distancia
-                            física al relacionarnos con otras personas.
+                            Estudia cómo utilizamos el espacio y la
+                            distancia física al relacionarnos con
+                            otras personas.
                         </p>
                     </article>
 
@@ -886,9 +1131,8 @@
                         <div class="icono">🔊</div>
                         <h3>Paralenguaje</h3>
                         <p>
-                            Incluye características de la voz como el tono,
-                            volumen, ritmo, velocidad y pausas. No son las
-                            palabras, sino la manera de pronunciarlas.
+                            Incluye características de la voz como
+                            el tono, volumen, ritmo, velocidad y pausas.
                         </p>
                     </article>
 
@@ -896,8 +1140,9 @@
                         <div class="icono">⏳</div>
                         <h3>Uso del tiempo</h3>
                         <p>
-                            La puntualidad, las pausas y el tiempo que dedicamos
-                            a escuchar también pueden transmitir mensajes.
+                            La puntualidad, las pausas y el tiempo
+                            que dedicamos a escuchar también pueden
+                            transmitir mensajes.
                         </p>
                     </article>
 
@@ -905,27 +1150,31 @@
                         <div class="icono">🤝</div>
                         <h3>Contacto físico</h3>
                         <p>
-                            Acciones como un saludo de mano, un abrazo o una
-                            palmada pueden comunicar cercanía, apoyo o respeto,
-                            siempre considerando los límites personales.
+                            Acciones como un saludo de mano, un abrazo
+                            o una palmada pueden comunicar cercanía,
+                            apoyo o respeto, considerando siempre
+                            los límites personales.
                         </p>
                     </article>
+
                 </div>
 
                 <div class="destacado">
-                    <strong>Ejemplo cotidiano:</strong> alguien puede decir que
-                    está tranquilo, pero hablar con un tono elevado, fruncir el
-                    ceño y mantener una postura tensa. Sus palabras y su lenguaje
-                    corporal podrían transmitir mensajes diferentes. Por eso es
-                    importante interpretar el contexto y no sacar conclusiones
-                    únicamente por un gesto.
+                    <strong>Ejemplo cotidiano:</strong> alguien puede decir
+                    que está tranquilo, pero hablar con un tono elevado,
+                    fruncir el ceño y mantener una postura tensa.
+                    Sus palabras y su lenguaje corporal podrían transmitir
+                    mensajes diferentes. Por eso debemos interpretar
+                    el contexto y no sacar conclusiones por un solo gesto.
                 </div>
+
             </div>
         </section>
 
         <!-- SUBJETIVO Y OBJETIVO -->
-        <section class="fondo-alterno" id="subjetivo">
+        <section id="subjetivo">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Interpretación de los mensajes</small>
                     <h2>Lo subjetivo y lo objetivo en una conversación</h2>
@@ -936,18 +1185,19 @@
                 </div>
 
                 <div class="dos-columnas">
+
                     <article class="tarjeta">
                         <div class="icono">💭</div>
                         <h3>Lo subjetivo</h3>
                         <p>
-                            Es aquello que depende de la opinión, percepción,
-                            experiencia, emociones o interpretación personal
-                            de alguien. Puede variar de una persona a otra.
+                            Depende de la opinión, percepción, experiencia,
+                            emociones o interpretación personal de alguien.
+                            Puede variar de una persona a otra.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "Esta película es aburrida".
-                            Es una opinión personal, porque otra persona puede
-                            disfrutarla.
+                            <strong>Ejemplo:</strong> "Esta película es
+                            aburrida". Es una opinión personal, porque
+                            otra persona puede disfrutarla.
                         </div>
                     </article>
 
@@ -955,56 +1205,64 @@
                         <div class="icono">📊</div>
                         <h3>Lo objetivo</h3>
                         <p>
-                            Se relaciona con hechos, datos o información que
-                            pueden comprobarse mediante evidencias y que no
-                            dependen únicamente de los sentimientos de quien habla.
+                            Se relaciona con hechos, datos o información
+                            que pueden comprobarse mediante evidencias
+                            y no dependen únicamente de los sentimientos
+                            de quien habla.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "La película dura dos horas".
-                            Es un dato que puede verificarse.
+                            <strong>Ejemplo:</strong> "La película dura
+                            dos horas". Es un dato que puede verificarse.
                         </div>
                     </article>
+
                 </div>
 
                 <div class="destacado">
                     <strong>¿Por qué es importante diferenciarlos?</strong>
-                    Porque permite evitar discusiones innecesarias. Una opinión
-                    no debe presentarse como si fuera un hecho, y un hecho
-                    comprobable no debería descartarse simplemente porque
-                    no coincide con nuestra opinión.
+                    Porque permite evitar discusiones innecesarias.
+                    Una opinión no debe presentarse como si fuera un hecho,
+                    y un hecho comprobable no debería descartarse
+                    simplemente porque no coincide con nuestra opinión.
                 </div>
+
             </div>
         </section>
 
         <!-- FUNCIONES DEL LENGUAJE -->
-        <section id="funciones">
+        <section class="fondo-alterno" id="funciones">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
-                    <small>Propósitos del mensaje</small>
-                    <h2>Funciones del lenguaje</h2>
+                    <small>Propósitos del lenguaje</small>
+                    <h2>Las seis funciones del lenguaje</h2>
                     <p>
-                        El lenguaje cumple diferentes propósitos dependiendo
-                        de lo que queremos comunicar.
+                        Cada mensaje puede tener una intención diferente
+                        según lo que queremos conseguir al comunicarnos.
                     </p>
                 </div>
 
                 <p class="introduccion">
-                    Las funciones del lenguaje explican la intención que tiene
-                    una persona cuando transmite un mensaje. El lingüista
+                    Las funciones del lenguaje explican la intención
+                    que tiene una persona cuando transmite un mensaje.
                     Roman Jakobson identificó seis funciones principales,
-                    relacionadas con los elementos que intervienen en la comunicación.
+                    relacionadas con los elementos que intervienen
+                    en la comunicación.
                 </p>
 
                 <div class="tarjetas">
+
                     <article class="tarjeta">
                         <div class="icono">🌍</div>
                         <h3>1. Referencial o informativa</h3>
                         <p>
-                            Se utiliza para transmitir información sobre hechos,
-                            situaciones o acontecimientos. Se centra en el contexto.
+                            Se utiliza para transmitir información
+                            sobre hechos, situaciones o acontecimientos.
+                            Se centra en el contexto.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "Hoy es lunes y está lloviendo".
+                            <strong>Ejemplo:</strong> "Hoy es lunes
+                            y está lloviendo".
                         </div>
                     </article>
 
@@ -1012,11 +1270,12 @@
                         <div class="icono">❤️</div>
                         <h3>2. Emotiva o expresiva</h3>
                         <p>
-                            Permite manifestar sentimientos, emociones, opiniones
-                            y estados de ánimo del emisor.
+                            Permite manifestar sentimientos, emociones,
+                            opiniones y estados de ánimo del emisor.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "¡Estoy muy feliz por esta noticia!".
+                            <strong>Ejemplo:</strong> "¡Estoy muy feliz
+                            por esta noticia!".
                         </div>
                     </article>
 
@@ -1024,11 +1283,13 @@
                         <div class="icono">👉</div>
                         <h3>3. Apelativa o conativa</h3>
                         <p>
-                            Busca influir en el receptor, obtener una respuesta,
-                            dar una orden, hacer una petición o convencer.
+                            Busca influir en el receptor, obtener
+                            una respuesta, dar una orden, hacer
+                            una petición o convencer.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "Por favor, cierra la puerta".
+                            <strong>Ejemplo:</strong> "Por favor,
+                            cierra la puerta".
                         </div>
                     </article>
 
@@ -1036,11 +1297,13 @@
                         <div class="icono">📞</div>
                         <h3>4. Fática o de contacto</h3>
                         <p>
-                            Se utiliza para iniciar, mantener, comprobar o finalizar
-                            el contacto entre las personas que se comunican.
+                            Se utiliza para iniciar, mantener,
+                            comprobar o finalizar el contacto
+                            entre las personas.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "¿Aló?, ¿me escuchas?".
+                            <strong>Ejemplo:</strong> "¿Aló?,
+                            ¿me escuchas?".
                         </div>
                     </article>
 
@@ -1048,12 +1311,14 @@
                         <div class="icono">🔤</div>
                         <h3>5. Metalingüística</h3>
                         <p>
-                            Se presenta cuando utilizamos el lenguaje para explicar
-                            el significado de una palabra o hablar del propio idioma.
+                            Se presenta cuando utilizamos el lenguaje
+                            para explicar el significado de una palabra
+                            o hablar del propio idioma.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "La palabra asertividad
-                            se relaciona con expresar ideas de manera respetuosa".
+                            <strong>Ejemplo:</strong> "La palabra
+                            asertividad se relaciona con expresar
+                            ideas de manera respetuosa".
                         </div>
                     </article>
 
@@ -1061,46 +1326,52 @@
                         <div class="icono">🎨</div>
                         <h3>6. Poética o estética</h3>
                         <p>
-                            Se enfoca en la forma en que se construye el mensaje,
-                            utilizando recursos expresivos para producir belleza,
-                            ritmo o un efecto especial.
+                            Se enfoca en la forma en que se construye
+                            el mensaje, utilizando recursos expresivos
+                            para producir belleza, ritmo o un efecto especial.
                         </p>
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> "Tus palabras son puentes
-                            que acercan corazones".
+                            <strong>Ejemplo:</strong> "Tus palabras
+                            son puentes que acercan corazones".
                         </div>
                     </article>
+
                 </div>
 
                 <div class="destacado">
                     <strong>Para recordar:</strong> en una misma conversación
-                    pueden aparecer varias funciones del lenguaje. Sin embargo,
-                    normalmente una de ellas predomina según la intención
-                    principal del mensaje.
+                    pueden aparecer varias funciones del lenguaje.
+                    Sin embargo, normalmente una de ellas predomina
+                    según la intención principal del mensaje.
                 </div>
+
             </div>
         </section>
 
         <!-- MODELOS DE COMUNICACIÓN -->
-        <section class="fondo-alterno" id="modelos">
+        <section id="modelos">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
-                    <small>Teorías de la comunicación</small>
+                    <small>Comprender el proceso comunicativo</small>
                     <h2>Modelo tradicional y modelo de Jakobson</h2>
                     <p>
-                        Ambos modelos permiten comprender cómo se transmite
-                        un mensaje, pero no se enfocan exactamente en los mismos aspectos.
+                        Dos formas de explicar cómo se desarrolla
+                        la comunicación y qué elementos intervienen.
                     </p>
                 </div>
 
                 <div class="dos-columnas">
+
                     <article class="modelo">
                         <h3>Modelo tradicional o lineal</h3>
+
                         <p>
-                            Es una representación básica del proceso comunicativo.
-                            Explica cómo un mensaje pasa desde un emisor hasta un
-                            receptor mediante un canal. En el modelo de Shannon
-                            y Weaver también se considera el ruido, que puede
+                            Es una representación básica del proceso
+                            comunicativo. Explica cómo un mensaje pasa
+                            desde un emisor hasta un receptor mediante
+                            un canal. En el modelo de Shannon y Weaver
+                            también se considera el ruido, que puede
                             interferir en la transmisión.
                         </p>
 
@@ -1114,9 +1385,8 @@
                             <span>Receptor</span>
                         </div>
 
-                        <p>
-                            <strong>Elementos principales:</strong>
-                        </p>
+                        <p><strong>Elementos principales:</strong></p>
+
                         <ul class="lista">
                             <li><strong>Emisor:</strong> quien origina el mensaje.</li>
                             <li><strong>Mensaje:</strong> información que se transmite.</li>
@@ -1126,19 +1396,22 @@
                         </ul>
 
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> una persona envía un mensaje
-                            de texto y otra lo recibe. Si falla la conexión,
-                            aparece una interferencia en el proceso.
+                            <strong>Ejemplo:</strong> una persona envía
+                            un mensaje de texto y otra lo recibe.
+                            Si falla la conexión, aparece una interferencia.
                         </div>
                     </article>
 
                     <article class="modelo">
                         <h3>Modelo de Roman Jakobson</h3>
+
                         <p>
-                            Este modelo amplía la comprensión de la comunicación
-                            al identificar seis elementos que intervienen en
-                            el intercambio de mensajes. Cada elemento se relaciona
-                            con una función del lenguaje.
+                            Este modelo identifica seis elementos que
+                            intervienen en la comunicación. Cada uno
+                            se relaciona con una función del lenguaje.
+                            Permite comprender no solamente cómo se
+                            transmite el mensaje, sino también qué
+                            propósito cumple.
                         </p>
 
                         <div class="flujo">
@@ -1149,9 +1422,8 @@
                             <span>Receptor</span>
                         </div>
 
-                        <p>
-                            <strong>Sus seis elementos son:</strong>
-                        </p>
+                        <p><strong>Sus seis elementos son:</strong></p>
+
                         <ul class="lista">
                             <li><strong>Emisor:</strong> quien transmite el mensaje.</li>
                             <li><strong>Receptor:</strong> quien recibe el mensaje.</li>
@@ -1162,17 +1434,21 @@
                         </ul>
 
                         <div class="destacado">
-                            <strong>Ejemplo:</strong> dos personas conversan en
-                            español sobre una situación. Comparten un código,
-                            utilizan la voz como contacto y hablan sobre un
-                            contexto determinado.
+                            <strong>Ejemplo:</strong> dos personas conversan
+                            en español sobre una situación. Comparten un
+                            código, utilizan la voz como contacto y hablan
+                            sobre un contexto determinado.
                         </div>
                     </article>
+
                 </div>
 
                 <div class="encabezado" style="margin-top: 50px;">
                     <h2>Comparación de los dos modelos</h2>
-                    <p>Sus principales diferencias se pueden observar en la siguiente tabla.</p>
+                    <p>
+                        Sus principales diferencias se pueden observar
+                        en la siguiente tabla.
+                    </p>
                 </div>
 
                 <div class="tabla-contenedor">
@@ -1184,27 +1460,32 @@
                                 <th>Modelo de Jakobson</th>
                             </tr>
                         </thead>
+
                         <tbody>
                             <tr>
                                 <td>Enfoque</td>
                                 <td>Transmisión de información.</td>
                                 <td>Elementos y propósitos del lenguaje.</td>
                             </tr>
+
                             <tr>
                                 <td>Elementos</td>
                                 <td>Emisor, mensaje, canal y receptor; el ruido puede interferir.</td>
                                 <td>Emisor, receptor, mensaje, contexto, código y contacto.</td>
                             </tr>
+
                             <tr>
                                 <td>Intención</td>
                                 <td>Explicar cómo llega un mensaje a su destinatario.</td>
                                 <td>Explicar cómo se organiza el mensaje y qué función cumple.</td>
                             </tr>
+
                             <tr>
                                 <td>Funciones del lenguaje</td>
                                 <td>No constituye su clasificación principal.</td>
                                 <td>Relaciona los elementos con seis funciones del lenguaje.</td>
                             </tr>
+
                             <tr>
                                 <td>Ejemplo</td>
                                 <td>Enviar y recibir un mensaje por teléfono.</td>
@@ -1215,33 +1496,38 @@
                 </div>
 
                 <div class="destacado">
-                    <strong>Conclusión:</strong> el modelo tradicional ayuda a
-                    entender el recorrido de la información, mientras que el
-                    modelo de Jakobson permite analizar los elementos que hacen
-                    posible la comunicación y la intención del mensaje.
+                    <strong>Conclusión:</strong> el modelo tradicional
+                    ayuda a entender el recorrido de la información,
+                    mientras que el modelo de Jakobson permite analizar
+                    los elementos que hacen posible la comunicación
+                    y la intención del mensaje.
                 </div>
+
             </div>
         </section>
 
-        <!-- IMPORTANCIA EN LA VIDA COTIDIANA -->
-        <section id="importancia">
+        <!-- IMPORTANCIA DE LA ASERTIVIDAD -->
+        <section class="fondo-alterno" id="importancia">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Aplicación cotidiana</small>
-                    <h2>¿Por qué es importante comunicarnos bien?</h2>
+                    <h2>¿Por qué es importante la comunicación asertiva?</h2>
                     <p>
-                        La comunicación influye en nuestras relaciones,
-                        decisiones y en la forma de afrontar los problemas.
+                        Comunicarnos adecuadamente influye en nuestras
+                        relaciones, decisiones y convivencia.
                     </p>
                 </div>
 
                 <div class="tarjetas">
+
                     <article class="tarjeta">
                         <div class="icono">🧠</div>
                         <h3>Mejora la comprensión</h3>
                         <p>
-                            Ayuda a expresar las ideas con claridad y a evitar
-                            confusiones que pueden surgir por mensajes incompletos.
+                            Ayuda a expresar las ideas con claridad
+                            y evitar confusiones que pueden surgir
+                            por mensajes incompletos.
                         </p>
                     </article>
 
@@ -1249,8 +1535,9 @@
                         <div class="icono">❤️</div>
                         <h3>Fortalece las relaciones</h3>
                         <p>
-                            Permite construir vínculos basados en la confianza,
-                            el respeto y la comprensión mutua.
+                            Permite construir vínculos basados
+                            en la confianza, el respeto y la
+                            comprensión mutua.
                         </p>
                     </article>
 
@@ -1258,8 +1545,8 @@
                         <div class="icono">⚖️</div>
                         <h3>Ayuda a resolver conflictos</h3>
                         <p>
-                            Facilita expresar desacuerdos sin recurrir a los
-                            insultos, las amenazas o las discusiones innecesarias.
+                            Facilita expresar desacuerdos sin recurrir
+                            a insultos, amenazas o discusiones innecesarias.
                         </p>
                     </article>
 
@@ -1267,8 +1554,8 @@
                         <div class="icono">🌱</div>
                         <h3>Fortalece la confianza personal</h3>
                         <p>
-                            Nos permite expresar nuestras necesidades y defender
-                            nuestras opiniones sin sentir que debemos imponerlas.
+                            Nos permite expresar nuestras necesidades
+                            y defender nuestras opiniones sin imponerlas.
                         </p>
                     </article>
 
@@ -1276,8 +1563,9 @@
                         <div class="icono">🤝</div>
                         <h3>Facilita la convivencia</h3>
                         <p>
-                            Contribuye a crear ambientes donde las personas pueden
-                            participar, escuchar y llegar a acuerdos.
+                            Contribuye a crear ambientes donde las
+                            personas pueden participar, escuchar
+                            y llegar a acuerdos.
                         </p>
                     </article>
 
@@ -1285,101 +1573,200 @@
                         <div class="icono">💡</div>
                         <h3>Favorece el aprendizaje</h3>
                         <p>
-                            Preguntar, escuchar y compartir conocimientos permite
-                            comprender nuevas ideas y aprender de otras personas.
+                            Preguntar, escuchar y compartir conocimientos
+                            permite comprender nuevas ideas y aprender
+                            de otras personas.
                         </p>
                     </article>
+
                 </div>
+
+            </div>
+        </section>
+
+        <!-- MIS TRABAJOS -->
+        <section id="mis-trabajos">
+            <div class="contenedor revelar">
+
+                <div class="encabezado">
+                    <small>Portafolio personal</small>
+                    <h2>Mis trabajos</h2>
+                    <p>
+                        En este espacio presento algunas de las actividades,
+                        trabajos y evidencias que he realizado durante
+                        mi proceso de aprendizaje.
+                    </p>
+                </div>
+
+                <div class="tarjetas">
+
+                    <article class="tarjeta">
+                        <div class="icono">📄</div>
+                        <h3>Trabajo 1</h3>
+                        <p>
+                            Agrega aquí el nombre y una breve descripción
+                            de tu primera actividad o evidencia.
+                        </p>
+                        <a href="https://drive.google.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="boton trabajo-enlace">
+                            Ver trabajo
+                        </a>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">💻</div>
+                        <h3>Trabajo 2</h3>
+                        <p>
+                            Describe aquí otra actividad, presentación
+                            o evidencia que quieras compartir.
+                        </p>
+                        <a href="https://drive.google.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="boton trabajo-enlace">
+                            Ver trabajo
+                        </a>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">📚</div>
+                        <h3>Trabajo 3</h3>
+                        <p>
+                            Explica brevemente en qué consistió esta
+                            actividad y qué conocimientos adquiriste.
+                        </p>
+                        <a href="https://drive.google.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="boton trabajo-enlace">
+                            Ver trabajo
+                        </a>
+                    </article>
+
+                </div>
+
+                <div class="destacado">
+                    <strong>Nota:</strong> reemplaza los enlaces de Google
+                    Drive por los enlaces reales de tus trabajos y cambia
+                    los títulos y descripciones según las evidencias
+                    que quieras presentar.
+                </div>
+
             </div>
         </section>
 
         <!-- SOBRE MÍ -->
         <section class="fondo-alterno" id="sobre-mi">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Presentación personal</small>
                     <h2>Sobre mí</h2>
-                    <p>Un poco sobre la persona detrás de este proyecto.</p>
+                    <p>
+                        Un poco sobre la persona detrás de este proyecto.
+                    </p>
                 </div>
 
                 <div class="perfil">
+
                     <div class="avatar">👨‍💻</div>
+
                     <h3>José Ismael Díaz Vidarte</h3>
                     <p>18 años · Medellín, Colombia</p>
+
                     <br>
+
                     <p>
-                        Soy bachiller técnico en Sistemas Teleinformática y
-                        actualmente soy aprendiz del SENA en el programa de
-                        Análisis y Desarrollo de Software.
+                        Soy bachiller técnico en Sistemas Teleinformática
+                        y actualmente soy aprendiz del SENA en el programa
+                        de Análisis y Desarrollo de Software.
                     </p>
+
                     <br>
+
                     <p>
-                        Me considero una persona que aprende rápido, con interés
-                        por la tecnología y por adquirir nuevos conocimientos.
-                        También valoro el respeto, la empatía, el liderazgo y
-                        la capacidad de trabajar con otras personas.
+                        Me considero una persona que aprende rápido,
+                        con interés por la tecnología y por adquirir
+                        nuevos conocimientos. También valoro el respeto,
+                        la empatía, el liderazgo y la capacidad de
+                        trabajar con otras personas.
                     </p>
+
                 </div>
+
             </div>
         </section>
 
-        <!-- REFLEXIÓN PERSONAL -->
+        <!-- REFLEXIÓN -->
         <section id="reflexion">
             <div class="contenedor revelar">
+
                 <div class="encabezado">
                     <small>Opinión personal</small>
                     <h2>Mi reflexión sobre la comunicación</h2>
                     <p>
-                        Lo que aprendí y la importancia que tiene este tema
-                        en mi vida.
+                        Lo que aprendí y la importancia que tiene
+                        este tema en mi vida.
                     </p>
                 </div>
 
                 <div class="reflexion">
+
                     <h3>La comunicación va más allá de hablar</h3>
 
                     <p>
-                        Considero que la comunicación es una de las cosas más
-                        importantes en la vida, porque está presente en casi
-                        todo lo que hacemos. Desde una conversación familiar
-                        hasta una situación en la que debemos tomar una decisión,
-                        siempre necesitamos expresar algo y comprender a los demás.
+                        Considero que la comunicación es una de las cosas
+                        más importantes en la vida, porque está presente
+                        en casi todo lo que hacemos. Desde una conversación
+                        familiar hasta una situación en la que debemos
+                        tomar una decisión, siempre necesitamos expresar
+                        algo y comprender a los demás.
                     </p>
 
                     <p>
-                        Algo que me parece importante es entender que no todas
-                        las personas piensan igual. A veces podemos tener una
-                        opinión diferente y eso no significa que alguien esté
-                        equivocado. Por eso considero que aprender a escuchar
-                        y respetar otros puntos de vista es tan importante como
+                        Algo que me parece importante es entender que
+                        no todas las personas piensan igual. A veces
+                        podemos tener una opinión diferente y eso no
+                        significa que alguien esté equivocado. Por eso
+                        considero que aprender a escuchar y respetar
+                        otros puntos de vista es tan importante como
                         saber expresar los propios.
                     </p>
 
                     <p>
-                        También pienso que la forma en que decimos las cosas
-                        puede cambiar completamente el resultado de una
-                        conversación. No es lo mismo expresar una molestia
-                        con tranquilidad que hacerlo mediante gritos o indirectas.
-                        Muchas veces los problemas no comienzan por lo que
-                        queremos decir, sino por la manera en que lo expresamos.
+                        También pienso que la forma en que decimos
+                        las cosas puede cambiar completamente el
+                        resultado de una conversación. No es lo mismo
+                        expresar una molestia con tranquilidad que
+                        hacerlo mediante gritos o indirectas. Muchas
+                        veces los problemas no comienzan por lo que
+                        queremos decir, sino por la manera en que
+                        lo expresamos.
                     </p>
 
                     <p>
-                        Personalmente, considero que debo seguir fortaleciendo
-                        mi capacidad de escuchar, controlar mis reacciones y
-                        expresar mis ideas con mayor claridad. La comunicación
-                        asertiva no significa que nunca tendremos diferencias,
-                        sino que podemos enfrentarlas sin perder el respeto.
+                        Personalmente, considero que debo seguir
+                        fortaleciendo mi capacidad de escuchar,
+                        controlar mis reacciones y expresar mis ideas
+                        con mayor claridad. La comunicación asertiva
+                        no significa que nunca tendremos diferencias,
+                        sino que podemos enfrentarlas sin perder
+                        el respeto.
                     </p>
 
                     <p>
-                        Finalmente, me quedo con la idea de que comunicarnos
-                        bien no solo sirve para evitar conflictos, sino también
-                        para construir relaciones más sinceras, comprender
-                        diferentes formas de pensar y convivir mejor con quienes
+                        Finalmente, me quedo con la idea de que
+                        comunicarnos bien no solo sirve para evitar
+                        conflictos, sino también para construir
+                        relaciones más sinceras, comprender diferentes
+                        formas de pensar y convivir mejor con quienes
                         nos rodean.
                     </p>
+
                 </div>
+
             </div>
         </section>
 
@@ -1388,61 +1775,94 @@
     <!-- PIE DE PÁGINA -->
     <footer>
         <div class="contenedor">
+
             <p>
                 Proyecto individual realizado por
                 <strong>José Ismael Díaz Vidarte</strong>
             </p>
-            <p>Programa: Análisis y Desarrollo de Software · SENA</p>
-            <p style="margin-top: 10px;">COMUNICASOFT © 2026</p>
+
+            <p>
+                Programa: Análisis y Desarrollo de Software · SENA
+            </p>
+
+            <p style="margin-top: 10px;">
+                COMUNICASOFT © 2026
+            </p>
+
         </div>
     </footer>
 
     <script>
         // MENÚ RESPONSIVE
+
         const menuBtn = document.getElementById("menuBtn");
         const menu = document.getElementById("menu");
 
         menuBtn.addEventListener("click", () => {
+
             menu.classList.toggle("activo");
 
             const abierto = menu.classList.contains("activo");
+
             menuBtn.setAttribute("aria-expanded", abierto);
             menuBtn.textContent = abierto ? "✕" : "☰";
+
         });
 
-        // CERRAR MENÚ AL SELECCIONAR UNA SECCIÓN
+        // CERRAR EL MENÚ AL SELECCIONAR UNA SECCIÓN
+
         const enlaces = document.querySelectorAll(".menu a");
 
         enlaces.forEach(enlace => {
+
             enlace.addEventListener("click", () => {
+
                 menu.classList.remove("activo");
+
                 menuBtn.setAttribute("aria-expanded", "false");
                 menuBtn.textContent = "☰";
+
             });
+
         });
 
         // ANIMACIÓN DE APARICIÓN
+
         const elementos = document.querySelectorAll(".revelar");
 
         if ("IntersectionObserver" in window) {
-            const observador = new IntersectionObserver((entradas, observer) => {
-                entradas.forEach(entrada => {
-                    if (entrada.isIntersecting) {
-                        entrada.target.classList.add("visible");
-                        observer.unobserve(entrada.target);
-                    }
-                });
-            }, {
-                threshold: 0.12
-            });
+
+            const observador = new IntersectionObserver(
+                (entradas, observer) => {
+
+                    entradas.forEach(entrada => {
+
+                        if (entrada.isIntersecting) {
+
+                            entrada.target.classList.add("visible");
+
+                            observer.unobserve(entrada.target);
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.12
+                }
+            );
 
             elementos.forEach(elemento => {
                 observador.observe(elemento);
             });
+
         } else {
+
             elementos.forEach(elemento => {
                 elemento.classList.add("visible");
             });
+
         }
     </script>
 
