@@ -4,19 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Proyecto individual sobre el rol de la comunicación asertiva en el desempeño del tecnólogo en Análisis y Desarrollo de Software.">
-    <title>Comunicación Asertiva | José Ismael Díaz</title>
+    <meta name="description" content="Proyecto sobre la comunicación asertiva, sus pilares, formas, tipos, funciones y modelos de comunicación.">
+    <title>COMUNICASOFT | Comunicación asertiva</title>
 
     <style>
         :root {
             --fondo: #071426;
-            --fondo2: #0d2038;
-            --tarjeta: #122a46;
-            --azul: #1685e8;
-            --celeste: #55c5f5;
-            --blanco: #ffffff;
-            --gris: #b5c5d8;
-            --borde: rgba(255,255,255,0.10);
+            --fondo-secundario: #0c1e34;
+            --tarjeta: #102640;
+            --celeste: #38bdf8;
+            --celeste-claro: #7dd3fc;
+            --blanco: #f1f5f9;
+            --gris: #b6c5d6;
+            --borde: rgba(125, 211, 252, 0.16);
         }
 
         * {
@@ -27,73 +27,66 @@
         }
 
         body {
-            font-family: 'Segoe UI', Arial, sans-serif;
+            font-family: Arial, Helvetica, sans-serif;
             background: var(--fondo);
             color: var(--blanco);
             line-height: 1.7;
         }
 
         a {
-            text-decoration: none;
             color: inherit;
-        }
-
-        section {
-            padding: 100px 8%;
-            scroll-margin-top: 75px;
+            text-decoration: none;
         }
 
         .contenedor {
-            max-width: 1200px;
+            width: 90%;
+            max-width: 1150px;
             margin: auto;
         }
 
-        /* NAVEGACIÓN */
+        /* MENÚ */
 
         header {
+            background: rgba(7, 20, 38, 0.95);
+            backdrop-filter: blur(12px);
             position: fixed;
             top: 0;
-            left: 0;
             width: 100%;
             z-index: 1000;
-            background: rgba(7,20,38,0.94);
-            backdrop-filter: blur(15px);
             border-bottom: 1px solid var(--borde);
         }
 
         nav {
-            max-width: 1400px;
-            margin: auto;
-            padding: 15px 5%;
+            min-height: 75px;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
         .logo {
-            font-size: 19px;
-            font-weight: 800;
+            font-size: 25px;
+            font-weight: bold;
             color: var(--celeste);
+            letter-spacing: 1px;
         }
 
         .logo span {
             color: white;
         }
 
-        .nav-links {
+        .menu {
             display: flex;
-            gap: 22px;
+            gap: 25px;
             list-style: none;
-            align-items: center;
         }
 
-        .nav-links a {
+        .menu a {
             color: var(--gris);
-            font-size: 13px;
-            transition: .3s;
+            font-size: 14px;
+            transition: 0.3s;
         }
 
-        .nav-links a:hover {
+        .menu a:hover {
             color: var(--celeste);
         }
 
@@ -102,167 +95,138 @@
             background: none;
             border: none;
             color: white;
-            font-size: 28px;
+            font-size: 27px;
             cursor: pointer;
         }
 
         /* PORTADA */
 
-        #inicio {
-            min-height: 100vh;
+        .portada {
+            min-height: 90vh;
             display: flex;
             align-items: center;
+            padding: 130px 0 80px;
             background:
-                radial-gradient(circle at 80% 40%, #12528b55, transparent 35%),
-                linear-gradient(135deg, #071426, #102b4b);
-            padding-top: 130px;
+                radial-gradient(circle at 80% 30%, rgba(56, 189, 248, 0.14), transparent 35%),
+                linear-gradient(135deg, #071426, #0c2340);
         }
 
-        .hero {
-            display: grid;
-            grid-template-columns: 1.3fr .7fr;
-            align-items: center;
-            gap: 50px;
+        .portada-contenido {
+            max-width: 800px;
         }
 
         .etiqueta {
             display: inline-block;
-            background: #1685e822;
-            border: 1px solid #1685e855;
-            color: var(--celeste);
-            padding: 7px 16px;
+            color: var(--celeste-claro);
+            border: 1px solid var(--borde);
+            background: rgba(56, 189, 248, 0.08);
+            padding: 7px 15px;
             border-radius: 30px;
             font-size: 13px;
             margin-bottom: 25px;
         }
 
-        .hero h1 {
-            font-size: clamp(35px, 5vw, 62px);
+        .portada h1 {
+            font-size: clamp(35px, 6vw, 62px);
             line-height: 1.15;
             margin-bottom: 25px;
         }
 
-        .hero h1 span {
+        .portada h1 span {
             color: var(--celeste);
         }
 
-        .hero p {
+        .portada p {
             color: var(--gris);
-            max-width: 600px;
+            font-size: 18px;
+            max-width: 700px;
             margin-bottom: 30px;
-            font-size: 17px;
         }
 
         .boton {
             display: inline-block;
-            background: var(--azul);
-            color: white;
-            padding: 13px 25px;
-            border-radius: 9px;
-            font-weight: 700;
-            transition: .3s;
-            border: none;
-            cursor: pointer;
+            background: var(--celeste);
+            color: #071426;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
         }
 
         .boton:hover {
-            background: var(--celeste);
-            color: #071426;
+            background: var(--celeste-claro);
             transform: translateY(-3px);
         }
 
-        .hero-visual {
-            display: flex;
-            justify-content: center;
-            align-items: center;
+        /* SECCIONES */
+
+        section {
+            padding: 90px 0;
+            scroll-margin-top: 75px;
         }
 
-        .hero-icon {
-            width: 270px;
-            height: 270px;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 115px;
-            background: linear-gradient(135deg, #1685e855, #55c5f522);
-            border: 2px solid #55c5f566;
-            box-shadow: 0 0 70px #1685e833;
-            animation: flotar 4s ease-in-out infinite;
+        .fondo-alterno {
+            background: var(--fondo-secundario);
         }
 
-        @keyframes flotar {
-            0%,100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
-        }
-
-        /* TÍTULOS */
-
-        .titulo {
+        .encabezado {
             text-align: center;
-            margin-bottom: 50px;
+            margin-bottom: 45px;
         }
 
-        .titulo small {
+        .encabezado small {
             color: var(--celeste);
             text-transform: uppercase;
-            letter-spacing: 3px;
-            font-weight: 700;
+            letter-spacing: 2px;
+            font-weight: bold;
         }
 
-        .titulo h2 {
-            font-size: clamp(27px, 4vw, 40px);
+        .encabezado h2 {
+            font-size: clamp(28px, 4vw, 40px);
             margin: 10px 0;
         }
 
-        .titulo p {
+        .encabezado p {
             color: var(--gris);
-            max-width: 700px;
+            max-width: 750px;
             margin: auto;
-        }
-
-        /* TARJETAS */
-
-        #importancia {
-            background: var(--fondo2);
         }
 
         .introduccion {
-            max-width: 950px;
-            margin: auto;
-            text-align: center;
             color: var(--gris);
-            font-size: 17px;
+            max-width: 950px;
+            margin: 0 auto 35px;
+            text-align: center;
         }
 
-        .grid-3 {
+        .tarjetas {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-            margin-top: 45px;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
         }
 
         .tarjeta {
             background: var(--tarjeta);
+            padding: 27px;
             border: 1px solid var(--borde);
-            padding: 30px;
-            border-radius: 16px;
-            transition: .3s;
+            border-radius: 15px;
+            transition: 0.3s;
         }
 
         .tarjeta:hover {
-            transform: translateY(-8px);
+            transform: translateY(-6px);
             border-color: var(--celeste);
         }
 
         .icono {
-            font-size: 35px;
-            margin-bottom: 15px;
+            font-size: 32px;
+            margin-bottom: 12px;
         }
 
         .tarjeta h3 {
-            color: var(--celeste);
+            color: var(--celeste-claro);
             margin-bottom: 12px;
+            font-size: 19px;
         }
 
         .tarjeta p {
@@ -270,253 +234,179 @@
             font-size: 15px;
         }
 
-        /* BENEFICIOS */
+        .tarjeta ul {
+            color: var(--gris);
+            padding-left: 20px;
+            margin-top: 10px;
+            font-size: 14px;
+        }
 
-        .beneficios {
+        .destacado {
+            background: rgba(56, 189, 248, 0.08);
+            border-left: 4px solid var(--celeste);
+            padding: 22px;
+            border-radius: 8px;
+            margin-top: 30px;
+            color: var(--gris);
+        }
+
+        .destacado strong {
+            color: var(--celeste-claro);
+        }
+
+        .dos-columnas {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 22px;
+            gap: 25px;
+            align-items: stretch;
         }
 
-        .beneficio {
-            display: flex;
-            gap: 20px;
-            align-items: flex-start;
+        .subtitulo {
+            color: var(--celeste-claro);
+            font-size: 23px;
+            margin-bottom: 15px;
         }
 
-        .numero {
-            min-width: 45px;
-            height: 45px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: #1685e833;
-            color: var(--celeste);
+        .lista {
+            padding-left: 22px;
+            color: var(--gris);
+        }
+
+        .lista li {
+            margin-bottom: 10px;
+        }
+
+        /* TABLA */
+
+        .tabla-contenedor {
+            overflow-x: auto;
+            margin-top: 25px;
+            border: 1px solid var(--borde);
             border-radius: 12px;
-            font-weight: 800;
-            font-size: 20px;
         }
 
-        .ejemplo {
-            margin-top: 15px;
-            background: #071426;
-            padding: 13px;
-            border-left: 3px solid var(--celeste);
-            border-radius: 5px;
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+            background: var(--tarjeta);
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--borde);
+        }
+
+        th {
+            color: var(--celeste);
+            background: #0c1e34;
+        }
+
+        td {
+            color: var(--gris);
             font-size: 14px;
-            color: #c5d8eb;
         }
 
-        /* TIPOS DE COMUNICACIÓN */
+        /* MODELOS */
 
-        #tipos {
-            background: var(--fondo2);
+        .modelo {
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            padding: 25px;
+            border-radius: 14px;
         }
 
-        .tipo {
-            border-top: 4px solid var(--azul);
-        }
-
-        .tipo.pasiva {
-            border-top-color: #f0b94b;
-        }
-
-        .tipo.agresiva {
-            border-top-color: #f36b6b;
-        }
-
-        .tipo.asertiva {
-            border-top-color: #37d6a0;
-        }
-
-        .reflexion-grupal {
-            margin-top: 40px;
-            background: linear-gradient(135deg, #123b62, #102943);
-            padding: 35px;
-            border-radius: 16px;
-            border: 1px solid #55c5f544;
-        }
-
-        .reflexion-grupal h3 {
+        .modelo h3 {
             color: var(--celeste);
             margin-bottom: 15px;
         }
 
-        .reflexion-grupal p {
-            color: var(--gris);
-        }
-
-        /* PRESENTACIÓN PERSONAL */
-
-        #equipo {
-            background: var(--fondo);
-        }
-
-        .perfil-contenedor {
-            max-width: 700px;
-            margin: auto;
-        }
-
-        .perfil {
-            text-align: center;
-            background: var(--tarjeta);
-            padding: 40px;
-            border: 1px solid var(--borde);
-            border-radius: 20px;
-            transition: .3s;
-        }
-
-        .perfil:hover {
-            transform: translateY(-7px);
-            border-color: var(--celeste);
-        }
-
-        .avatar {
-            width: 125px;
-            height: 125px;
-            margin: auto auto 20px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--azul), var(--celeste));
+        .flujo {
             display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 55px;
-            border: 4px solid #ffffff33;
-        }
-
-        .perfil h3 {
-            font-size: 24px;
-            color: var(--celeste);
-            margin-bottom: 8px;
-        }
-
-        .perfil .rol {
-            display: inline-block;
-            background: #1685e833;
-            color: var(--celeste);
-            border-radius: 20px;
-            padding: 6px 18px;
-            font-size: 13px;
-            margin: 15px 0;
-        }
-
-        .perfil p {
-            color: var(--gris);
-            font-size: 15px;
-        }
-
-        .datos {
-            display: flex;
-            justify-content: center;
             flex-wrap: wrap;
-            gap: 12px;
-            margin: 15px 0;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
         }
 
-        .dato {
-            background: #071426;
-            padding: 8px 14px;
-            border-radius: 8px;
-            color: var(--gris);
+        .flujo span {
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--celeste-claro);
+            padding: 10px 13px;
+            border-radius: 7px;
             font-size: 13px;
+            font-weight: bold;
         }
 
-        /* PORTAFOLIO */
-
-        #trabajos {
-            background: var(--fondo2);
+        .flecha {
+            color: var(--celeste);
+            font-size: 20px;
         }
 
-        .portafolio {
-            max-width: 650px;
+        /* REFLEXIÓN */
+
+        .reflexion {
+            max-width: 850px;
             margin: auto;
-        }
-
-        .trabajo {
             background: var(--tarjeta);
             border: 1px solid var(--borde);
             border-radius: 15px;
-            overflow: hidden;
-            transition: .3s;
-        }
-
-        .trabajo:hover {
-            transform: translateY(-7px);
-            border-color: var(--celeste);
-        }
-
-        .trabajo-img {
-            background: linear-gradient(135deg, #1262a5, #0a2440);
-            height: 180px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 70px;
-        }
-
-        .trabajo-info {
-            padding: 30px;
-        }
-
-        .trabajo-info h3 {
-            margin-bottom: 8px;
-            color: var(--celeste);
-        }
-
-        .trabajo-info p {
-            color: var(--gris);
-            font-size: 14px;
-            margin-bottom: 18px;
-        }
-
-        /* REFLEXIÓN FINAL */
-
-        #reflexiones {
-            background: var(--fondo);
-        }
-
-        .reflexiones {
-            max-width: 850px;
-            margin: auto;
-        }
-
-        .reflexion {
-            background: var(--tarjeta);
-            border: 1px solid var(--borde);
             padding: 35px;
-            border-radius: 18px;
-        }
-
-        .comillas {
-            color: var(--celeste);
-            font-size: 55px;
-            line-height: 1;
         }
 
         .reflexion p {
             color: var(--gris);
-            font-size: 16px;
-            margin: 15px 0;
+            margin-bottom: 18px;
         }
 
         .reflexion h3 {
             color: var(--celeste);
-            font-size: 18px;
-            margin-top: 20px;
+            margin-bottom: 15px;
         }
 
-        /* FOOTER */
+        /* SOBRE MÍ */
+
+        .perfil {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            background: var(--tarjeta);
+            border: 1px solid var(--borde);
+            border-radius: 15px;
+            padding: 35px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(56, 189, 248, 0.12);
+            border: 2px solid var(--celeste);
+            font-size: 40px;
+        }
+
+        .perfil h3 {
+            color: var(--celeste-claro);
+            margin-bottom: 8px;
+        }
+
+        .perfil p {
+            color: var(--gris);
+        }
+
+        /* PIE DE PÁGINA */
 
         footer {
-            background: #040c17;
-            padding: 40px 8%;
+            padding: 35px 0;
             text-align: center;
+            background: #050e1b;
             border-top: 1px solid var(--borde);
-        }
-
-        footer h3 {
-            color: var(--celeste);
-            margin-bottom: 12px;
         }
 
         footer p {
@@ -524,18 +414,16 @@
             font-size: 14px;
         }
 
-        footer .copyright {
-            margin-top: 20px;
-            font-size: 12px;
-            color: #71869f;
+        footer strong {
+            color: var(--celeste);
         }
 
         /* ANIMACIONES */
 
         .revelar {
             opacity: 0;
-            transform: translateY(30px);
-            transition: opacity .7s ease, transform .7s ease;
+            transform: translateY(25px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
         }
 
         .revelar.visible {
@@ -545,88 +433,72 @@
 
         /* RESPONSIVE */
 
-        @media (max-width: 1050px) {
-            .nav-links {
-                gap: 12px;
+        @media (max-width: 850px) {
+            .menu {
+                gap: 13px;
             }
 
-            .nav-links a {
-                font-size: 11px;
+            .menu a {
+                font-size: 12px;
             }
         }
 
-        @media (max-width: 850px) {
+        @media (max-width: 700px) {
             .menu-btn {
                 display: block;
             }
 
-            .nav-links {
+            .menu {
                 display: none;
                 position: absolute;
-                top: 65px;
+                top: 75px;
                 left: 0;
                 width: 100%;
-                padding: 20px;
-                background: #071426;
                 flex-direction: column;
-                align-items: flex-start;
+                background: #071426;
+                padding: 20px 5%;
                 border-bottom: 1px solid var(--borde);
             }
 
-            .nav-links.active {
+            .menu.activo {
                 display: flex;
             }
 
-            .nav-links a {
-                font-size: 14px;
+            .menu a {
+                font-size: 15px;
             }
 
-            .hero {
+            .dos-columnas {
                 grid-template-columns: 1fr;
-                text-align: center;
             }
 
-            .hero p {
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .hero-visual {
-                display: none;
-            }
-
-            .grid-3,
-            .beneficios {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 580px) {
             section {
-                padding: 75px 6%;
+                padding: 70px 0;
             }
 
-            .grid-3,
-            .beneficios {
-                grid-template-columns: 1fr;
+            .portada {
+                min-height: 80vh;
             }
 
-            .hero h1 {
-                font-size: 36px;
+            .portada p {
+                font-size: 16px;
             }
 
-            .reflexion-grupal,
-            .perfil,
-            .reflexion {
-                padding: 23px;
+            .reflexion, .perfil {
+                padding: 25px;
             }
         }
 
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 scroll-behavior: auto !important;
-                animation: none !important;
-                transition: none !important;
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
+
+            .revelar {
+                opacity: 1;
+                transform: none;
             }
         }
     </style>
@@ -634,630 +506,945 @@
 
 <body>
 
-<!-- NAVEGACIÓN -->
-<header>
-    <nav>
-        <a href="#inicio" class="logo">COMUNICA<span>SOFT.</span></a>
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header>
+        <nav class="contenedor">
+            <a href="#inicio" class="logo">COMUNICA<span>SOFT</span></a>
 
-        <button class="menu-btn" id="menuBtn"
-                aria-label="Abrir menú" aria-expanded="false">
-            ☰
-        </button>
+            <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+                ☰
+            </button>
 
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#importancia">Importancia</a></li>
-            <li><a href="#desarrollo">Beneficios</a></li>
-            <li><a href="#tipos">Tipos</a></li>
-            <li><a href="#equipo">Sobre mí</a></li>
-            <li><a href="#trabajos">Mi trabajo</a></li>
-            <li><a href="#reflexiones">Reflexión</a></li>
-        </ul>
-    </nav>
-</header>
+            <ul class="menu" id="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#tipos">Tipos</a></li>
+                <li><a href="#formas">Formas</a></li>
+                <li><a href="#no-verbal">No verbal</a></li>
+                <li><a href="#funciones">Funciones</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<!-- 1. PORTADA -->
-<section id="inicio">
-    <div class="contenedor hero">
+    <!-- PORTADA -->
+    <main>
+        <section class="portada" id="inicio">
+            <div class="contenedor portada-contenido revelar">
+                <span class="etiqueta">Proyecto de Comunicaciones · SENA ADS</span>
 
-        <div>
-            <span class="etiqueta">🎓 PROYECTO FORMATIVO SENA</span>
+                <h1>
+                    El poder de una
+                    <span>comunicación asertiva</span>
+                </h1>
 
-            <h1>
-                Comunicación Asertiva:
-                <span>La Clave del Éxito en el Desarrollo de Software</span>
-            </h1>
-
-            <p>
-                Programar no consiste solamente en escribir código.
-                También significa escuchar, compartir ideas, solucionar
-                problemas y aprender a trabajar con otras personas.
-                Descubre por qué comunicarnos bien puede marcar la
-                diferencia en nuestro futuro profesional.
-            </p>
-
-            <a href="#importancia" class="boton">Ver el proyecto →</a>
-        </div>
-
-        <div class="hero-visual">
-            <div class="hero-icon">💬</div>
-        </div>
-
-    </div>
-</section>
-
-<!-- 2. IMPORTANCIA -->
-<section id="importancia">
-    <div class="contenedor">
-
-        <div class="titulo">
-            <small>01 / Fundamentos</small>
-            <h2>¿Qué es la comunicación y por qué es importante?</h2>
-            <p>Una habilidad que utilizamos todos los días y que también define nuestra forma de trabajar.</p>
-        </div>
-
-        <div class="introduccion">
-            <p>
-                Para mí, comunicarnos es mucho más que hablar o enviar
-                un mensaje. Es compartir lo que pensamos, expresar
-                nuestras ideas, escuchar a los demás y asegurarnos de
-                que estamos entendiendo lo mismo. En nuestra vida diaria,
-                la comunicación nos permite relacionarnos y resolver
-                diferentes situaciones.
-            </p>
-            <br>
-            <p>
-                En el trabajo en equipo es todavía más importante,
-                porque cada persona puede tener una idea diferente.
-                En el desarrollo de software necesitamos comunicarnos
-                constantemente con compañeros, instructores y clientes.
-                Un mensaje mal explicado puede generar errores, retrasos
-                o confusiones en un proyecto. Por eso, aprender a
-                comunicarnos correctamente es tan importante como
-                aprender a programar.
-            </p>
-        </div>
-
-        <div class="grid-3">
-
-            <article class="tarjeta revelar">
-                <div class="icono">👂</div>
-                <h3>Escuchar</h3>
                 <p>
-                    Prestar atención a lo que dicen los demás, sin
-                    interrumpir y tratando de comprender sus ideas.
-                    Escuchar también permite encontrar soluciones
-                    que quizás no habíamos considerado.
+                    Comunicarnos no consiste solamente en hablar. También significa
+                    escuchar, comprender, expresar nuestras ideas y reconocer que
+                    cada persona tiene una manera diferente de pensar y sentir.
                 </p>
-            </article>
 
-            <article class="tarjeta revelar">
-                <div class="icono">🗣️</div>
-                <h3>Expresar</h3>
-                <p>
-                    Compartir nuestras opiniones, dudas y propuestas
-                    de manera clara y respetuosa. No debemos tener
-                    miedo de aportar ideas o reconocer cuando
-                    necesitamos ayuda.
+                <a href="#introduccion" class="boton">Explorar contenido</a>
+            </div>
+        </section>
+
+        <!-- INTRODUCCIÓN -->
+        <section id="introduccion">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Introducción</small>
+                    <h2>¿Qué es la comunicación asertiva?</h2>
+                    <p>Una habilidad necesaria para relacionarnos de una mejor manera.</p>
+                </div>
+
+                <p class="introduccion">
+                    La comunicación asertiva es la capacidad de expresar pensamientos,
+                    opiniones, sentimientos y necesidades de forma clara, directa y
+                    respetuosa, sin agredir a los demás ni permitir que pasen por encima
+                    de nuestros propios derechos. No se trata de imponer lo que pensamos,
+                    sino de encontrar una manera adecuada de comunicarnos, incluso cuando
+                    existen diferencias o desacuerdos.
                 </p>
-            </article>
 
-            <article class="tarjeta revelar">
-                <div class="icono">🧠</div>
-                <h3>Entender</h3>
-                <p>
-                    Comprender el mensaje y la situación de la otra
-                    persona. No se trata solamente de escuchar palabras,
-                    sino de interpretar correctamente lo que nos
-                    quieren comunicar.
-                </p>
-            </article>
+                <div class="destacado">
+                    <strong>Idea principal:</strong> ser asertivo no significa tener
+                    siempre la razón, sino saber expresar lo que pensamos y sentimos
+                    respetando también lo que los demás tienen para decir.
+                </div>
+            </div>
+        </section>
 
-        </div>
-    </div>
-</section>
-
-<!-- 3. BENEFICIOS -->
-<section id="desarrollo">
-    <div class="contenedor">
-
-        <div class="titulo">
-            <small>02 / Aplicación profesional</small>
-            <h2>Comunicación asertiva en el desarrollo de software</h2>
-            <p>
-                Seis beneficios que puedo aplicar cuando trabajo
-                en proyectos tecnológicos.
-            </p>
-        </div>
-
-        <div class="beneficios">
-
-            <article class="tarjeta beneficio revelar">
-                <div class="numero">01</div>
-                <div>
-                    <h3>Claridad en la especificación de requisitos</h3>
+        <!-- LOS CUATRO PILARES -->
+        <section class="fondo-alterno" id="pilares">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Fundamentos</small>
+                    <h2>Los cuatro pilares de la comunicación asertiva</h2>
                     <p>
-                        Permite comprender exactamente qué necesita
-                        el cliente antes de comenzar a desarrollar
-                        un sistema.
+                        Son principios que ayudan a construir conversaciones más
+                        respetuosas, sinceras y comprensibles.
                     </p>
-                    <div class="ejemplo">
-                        💡 <strong>Ejemplo:</strong> Cuando el cliente
-                        pide un cambio a última hora, preguntamos qué
-                        necesita, qué debe modificarse y cómo afecta
-                        el proyecto, en lugar de asumir lo que quiere.
-                    </div>
                 </div>
-            </article>
 
-            <article class="tarjeta beneficio revelar">
-                <div class="numero">02</div>
-                <div>
-                    <h3>Colaboración efectiva</h3>
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="icono">🤝</div>
+                        <h3>1. Respeto</h3>
+                        <p>
+                            Consiste en reconocer que todas las personas tienen derecho
+                            a pensar, sentir y opinar de manera diferente. Implica evitar
+                            insultos, burlas, humillaciones o imposiciones.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">❤️</div>
+                        <h3>2. Empatía</h3>
+                        <p>
+                            Es la capacidad de ponerse en el lugar de otra persona e
+                            intentar comprender lo que siente o piensa, aunque no
+                            estemos de acuerdo con ella.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">👂</div>
+                        <h3>3. Escucha activa</h3>
+                        <p>
+                            Significa prestar verdadera atención, no interrumpir,
+                            observar y hacer preguntas para comprender el mensaje
+                            antes de responder.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">💬</div>
+                        <h3>4. Claridad y honestidad</h3>
+                        <p>
+                            Consiste en expresar lo que pensamos y sentimos de manera
+                            sincera, directa y comprensible, evitando mensajes confusos
+                            o engañosos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIPOS Y ESTILOS -->
+        <section id="tipos">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Maneras de expresarnos</small>
+                    <h2>Tipos y estilos de comunicación</h2>
                     <p>
-                        Ayuda a distribuir responsabilidades, compartir
-                        conocimientos y trabajar de manera organizada.
+                        La manera en que expresamos nuestras ideas influye en cómo
+                        nos relacionamos con otras personas.
                     </p>
-                    <div class="ejemplo">
-                        💡 <strong>Ejemplo:</strong> Si un compañero
-                        desarrolla el backend y otro el frontend,
-                        ambos deben explicar sus avances y ponerse
-                        de acuerdo sobre cómo conectar sus funcionalidades.
-                    </div>
                 </div>
-            </article>
 
-            <article class="tarjeta beneficio revelar">
-                <div class="numero">03</div>
-                <div>
-                    <h3>Resolución de conflictos</h3>
-                    <p>
-                        Nos permite solucionar desacuerdos sin
-                        convertirlos en discusiones personales.
-                    </p>
-                    <div class="ejemplo">
-                        💡 <strong>Ejemplo:</strong> Cuando hay un
-                        error en el código, en lugar de culpar al
-                        compañero, revisamos juntos qué ocurrió y
-                        buscamos la manera de corregirlo.
-                    </div>
-                </div>
-            </article>
+                <p class="introduccion">
+                    Los estilos de comunicación describen la actitud que adoptamos
+                    al expresar nuestras opiniones, necesidades y emociones.
+                    Algunos permiten construir relaciones sanas, mientras que otros
+                    pueden generar conflictos o malentendidos.
+                </p>
 
-            <article class="tarjeta beneficio revelar">
-                <div class="numero">04</div>
-                <div>
-                    <h3>Feedback constructivo</h3>
-                    <p>
-                        Permite dar y recibir opiniones para mejorar
-                        el trabajo sin desmotivar a los demás.
-                    </p>
-                    <div class="ejemplo">
-                        💡 <strong>Ejemplo:</strong> Si una interfaz
-                        tiene errores, podemos decir: "La estructura
-                        está bien, pero podemos mejorar la organización
-                        de los botones".
-                    </div>
-                </div>
-            </article>
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="icono">🌿</div>
+                        <h3>Comunicación asertiva</h3>
+                        <p>
+                            Permite expresar lo que pensamos y sentimos con seguridad,
+                            sinceridad y respeto. Defiende nuestros derechos sin
+                            perjudicar los de los demás.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "Entiendo tu opinión, pero
+                            pienso diferente y quisiera explicarte mi punto de vista".
+                        </div>
+                    </article>
 
-            <article class="tarjeta beneficio revelar">
-                <div class="numero">05</div>
-                <div>
-                    <h3>Relación con los clientes</h3>
-                    <p>
-                        Genera confianza y permite explicar aspectos
-                        técnicos utilizando palabras fáciles de entender.
-                    </p>
-                    <div class="ejemplo">
-                        💡 <strong>Ejemplo:</strong> Cuando un cliente
-                        no comprende una funcionalidad, explicamos
-                        su funcionamiento con ejemplos sencillos,
-                        sin utilizar términos técnicos innecesarios.
-                    </div>
-                </div>
-            </article>
+                    <article class="tarjeta">
+                        <div class="icono">🤐</div>
+                        <h3>Comunicación pasiva</h3>
+                        <p>
+                            Ocurre cuando una persona evita expresar sus opiniones
+                            o necesidades por miedo a generar conflictos, molestar
+                            a alguien o ser rechazada. Puede terminar aceptando
+                            situaciones con las que no está de acuerdo.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "No importa, hagamos lo que
+                            tú quieras", aunque realmente no esté de acuerdo.
+                        </div>
+                    </article>
 
-            <article class="tarjeta beneficio revelar">
-                <div class="numero">06</div>
-                <div>
-                    <h3>Negociación de plazos y recursos</h3>
-                    <p>
-                        Ayuda a establecer compromisos realistas y
-                        comunicar las dificultades a tiempo.
-                    </p>
-                    <div class="ejemplo">
-                        💡 <strong>Ejemplo:</strong> Cuando sabemos
-                        que no se alcanza a entregar una funcionalidad,
-                        explicamos la situación, proponemos una nueva
-                        fecha y buscamos alternativas.
-                    </div>
-                </div>
-            </article>
+                    <article class="tarjeta">
+                        <div class="icono">⚡</div>
+                        <h3>Comunicación agresiva</h3>
+                        <p>
+                            Se presenta cuando una persona expresa sus ideas de forma
+                            dominante, hostil o intimidante, sin respetar los
+                            sentimientos ni las opiniones de los demás.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "¡Se hace lo que yo digo
+                            y no quiero escuchar más!".
+                        </div>
+                    </article>
 
-        </div>
+                    
+<article class="tarjeta">
+    <div class="icono">🎭</div>
+    <h3>Comunicación pasivo-agresiva</h3>
+    <p>
+        Se caracteriza por expresar el enojo, la inconformidad o el desacuerdo
+        de manera indirecta. La persona evita comunicar claramente lo que
+        siente y puede recurrir a indirectas, sarcasmos o silencios intencionales.
+    </p>
+    <div class="destacado">
+        <strong>Ejemplo:</strong> "Tranquilo, haz lo que quieras",
+        aunque realmente esté molesto por la decisión.
     </div>
-</section>
+</article>
 
-<!-- 4. TIPOS DE COMUNICACIÓN -->
-<section id="tipos">
-    <div class="contenedor">
-
-        <div class="titulo">
-            <small>03 / Actividad de formación</small>
-            <h2>Tipos de comunicación y reflexión del reto</h2>
-            <p>
-                Conocer nuestra manera de comunicarnos es el primer
-                paso para mejorar nuestras relaciones.
-            </p>
-        </div>
-
-        <div class="grid-3">
-
-            <article class="tarjeta tipo pasiva revelar">
-                <div class="icono">🤐</div>
-                <h3>Comunicación pasiva</h3>
-                <p>
-                    Ocurre cuando una persona evita expresar lo que
-                    piensa por miedo a generar problemas o incomodar
-                    a los demás.
-                </p>
-                <div class="ejemplo">
-                    <strong>Ejemplo:</strong> Un programador nota
-                    un error en el proyecto, pero no lo menciona
-                    porque piensa que sus compañeros pueden molestarse.
-                </div>
-            </article>
-
-            <article class="tarjeta tipo agresiva revelar">
-                <div class="icono">😠</div>
-                <h3>Comunicación agresiva</h3>
-                <p>
-                    Se presenta cuando expresamos nuestras ideas
-                    de manera irrespetuosa, imponiendo nuestra
-                    opinión y sin considerar a los demás.
-                </p>
-                <div class="ejemplo">
-                    <strong>Ejemplo:</strong> Un integrante dice
-                    que el código de su compañero es malo y que
-                    solamente su manera de programar es correcta.
-                </div>
-            </article>
-
-            <article class="tarjeta tipo asertiva revelar">
-                <div class="icono">🤝</div>
-                <h3>Comunicación asertiva</h3>
-                <p>
-                    Consiste en expresar lo que pensamos y sentimos
-                    con seguridad, pero siempre respetando las
-                    opiniones de los demás.
-                </p>
-                <div class="ejemplo">
-                    <strong>Ejemplo:</strong> Un compañero encuentra
-                    un error y lo comunica con respeto, propone
-                    una solución y escucha otras alternativas.
-                </div>
-            </article>
-
-        </div>
-
-        <div class="reflexion-grupal revelar">
-            <h3>💭 Mi reflexión sobre el reto</h3>
-            <p>
-                Al realizar el reto en formación, aprendí que muchas
-                veces no somos completamente conscientes de la manera
-                en que nos comunicamos. Podemos quedarnos callados
-                para evitar discusiones o expresar nuestras ideas
-                sin pensar en cómo pueden sentirse los demás.
-            </p>
-            <br>
-            <p>
-                Esta actividad me permitió analizar mi comportamiento
-                y entender que siempre hay aspectos que puedo mejorar.
-                Considero que una de mis fortalezas es que me gusta
-                aprender, escuchar diferentes opiniones y aportar
-                cuando tengo algo que puede ayudar. Sin embargo,
-                también entiendo que debo seguir trabajando en la
-                manera de expresar mis ideas y afrontar los desacuerdos.
-            </p>
-            <br>
-            <p>
-                Como aprendiz de Análisis y Desarrollo de Software,
-                comprendí que no basta con saber programar. También
-                necesitamos saber explicar lo que hacemos, pedir
-                ayuda cuando algo se nos dificulta y aceptar
-                recomendaciones. La comunicación asertiva es mejor
-                que la pasiva porque no nos obliga a guardar silencio,
-                y es mejor que la agresiva porque nos permite defender
-                nuestras ideas sin irrespetar a nadie.
-            </p>
-            <br>
-            <p>
-                Mi conclusión es que quiero convertirme en un
-                profesional que no solamente tenga conocimientos
-                tecnológicos, sino que también sepa escuchar,
-                trabajar con otras personas y aportar a un buen
-                ambiente laboral.
-            </p>
-        </div>
-
+<article class="tarjeta">
+    <div class="icono">⚠️</div>
+    <h3>Comunicación agresivo-pasiva</h3>
+    <p>
+        Es una denominación que también se utiliza para describir el
+        comportamiento pasivo-agresivo. La persona puede alternar entre
+        respuestas hostiles y actitudes indirectas para manifestar su
+        inconformidad, sin expresar abiertamente lo que le molesta.
+    </p>
+    <div class="destacado">
+        <strong>Ejemplo:</strong> "¡Haz lo que quieras, a mí me da igual!",
+        acompañado de gestos de molestia y posteriormente de indiferencia.
     </div>
-</section>
+</article>
 
-<!-- 5. PRESENTACIÓN PERSONAL -->
-<section id="equipo">
-    <div class="contenedor">
-
-        <div class="titulo">
-            <small>04 / Presentación personal</small>
-            <h2>Sobre mí</h2>
-            <p>
-                Conoce un poco sobre mi formación, mis intereses
-                y lo que quiero aportar como futuro tecnólogo.
-            </p>
-        </div>
-
-        <div class="perfil-contenedor">
-            <article class="perfil revelar">
-
-                <div class="avatar">👨‍💻</div>
-
-                <h3>José Ismael Díaz Vidarte</h3>
-
-                <div class="datos">
-                    <span class="dato">🎂 18 años</span>
-                    <span class="dato">📍 Medellín, Colombia</span>
-                    <span class="dato">🎓 Aprendiz SENA</span>
                 </div>
 
-                <span class="rol">Desarrollador de software en formación</span>
+                <div class="destacado">
+                    <strong>Una aclaración importante:</strong> "agresivo-pasiva"
+                    suele ser otra forma de nombrar la comunicación pasivo-agresiva.
+                    No se considera normalmente un quinto estilo diferente.
+                    Lo importante es reconocer que en este comportamiento el
+                    desacuerdo se expresa indirectamente, en lugar de hablarlo
+                    de manera clara.
+                </div>
+            </div>
+        </section>
 
-                <p>
-                    Soy bachiller técnico en Sistemas Teleinformática
-                    y actualmente soy aprendiz del SENA en el programa
-                    de Análisis y Desarrollo de Software.
+        <!-- FORMAS DE COMUNICACIÓN -->
+        <section class="fondo-alterno" id="formas">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Cómo transmitimos los mensajes</small>
+                    <h2>Forma, tipo y estilo de comunicación</h2>
+                    <p>
+                        Toda situación comunicativa puede analizarse teniendo
+                        en cuenta estos tres aspectos.
+                    </p>
+                </div>
+
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="icono">📝</div>
+                        <h3>1. Forma: ¿cómo se transmite?</h3>
+                        <p>
+                            Se refiere al medio o manera en que se expresa un mensaje.
+                            Puede ser:
+                        </p>
+                        <ul>
+                            <li><strong>Oral:</strong> mediante palabras habladas.</li>
+                            <li><strong>Escrita:</strong> mediante textos, cartas o mensajes.</li>
+                            <li><strong>Gestual o visual:</strong> mediante gestos, imágenes y señales.</li>
+                        </ul>
+                        <p>
+                            <strong>Ejemplo:</strong> explicar algo en persona,
+                            escribir un mensaje o utilizar una señal de tránsito.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">👥</div>
+                        <h3>2. Tipo: ¿entre quiénes ocurre?</h3>
+                        <p>
+                            Se refiere a los participantes y al contexto en el que
+                            se desarrolla la comunicación.
+                        </p>
+                        <ul>
+                            <li><strong>Intrapersonal:</strong> diálogo con uno mismo.</li>
+                            <li><strong>Interpersonal:</strong> entre dos personas.</li>
+                            <li><strong>Grupal:</strong> entre varios integrantes de un grupo.</li>
+                            <li><strong>Masiva:</strong> dirigida a un público amplio mediante medios de comunicación.</li>
+                        </ul>
+                        <p>
+                            <strong>Ejemplo:</strong> reflexionar personalmente,
+                            conversar con un amigo o escuchar una noticia.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🗣️</div>
+                        <h3>3. Estilo: ¿con qué actitud se comunica?</h3>
+                        <p>
+                            Describe la forma de comportarse al expresar un mensaje
+                            y relacionarse con los demás.
+                        </p>
+                        <ul>
+                            <li><strong>Asertivo:</strong> claro y respetuoso.</li>
+                            <li><strong>Pasivo:</strong> evita expresar lo que piensa.</li>
+                            <li><strong>Agresivo:</strong> impone sus ideas.</li>
+                            <li><strong>Pasivo-agresivo:</strong> expresa el desacuerdo indirectamente.</li>
+                        </ul>
+                        <p>
+                            <strong>Ejemplo:</strong> expresar una inconformidad
+                            tranquilamente o hacerlo mediante insultos e indirectas.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="destacado">
+                    <strong>Para entenderlo mejor:</strong> una persona puede enviar
+                    un mensaje escrito (forma), a un compañero (tipo interpersonal)
+                    y hacerlo de manera asertiva (estilo). Los tres aspectos pueden
+                    estar presentes en una misma conversación.
+                </div>
+            </div>
+        </section>
+
+        <!-- COMUNICACIÓN NO VERBAL -->
+        <section id="no-verbal">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Más allá de las palabras</small>
+                    <h2>Comunicación no verbal</h2>
+                    <p>
+                        Nuestro cuerpo, los gestos y hasta el silencio pueden
+                        transmitir información.
+                    </p>
+                </div>
+
+                <p class="introduccion">
+                    La comunicación no verbal es aquella que transmite mensajes
+                    sin depender directamente de las palabras. A través de los
+                    movimientos, expresiones faciales, posturas, miradas y otros
+                    elementos podemos expresar emociones, actitudes e intenciones.
+                    Puede complementar, reforzar o incluso contradecir lo que decimos.
                 </p>
-                <br>
-                <p>
-                    Me considero una persona que aprende rápido,
-                    le gusta asumir responsabilidades y tiene
-                    facilidad para trabajar con otras personas.
-                    Me interesan la tecnología, la programación
-                    y descubrir nuevas herramientas.
+
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="icono">🙂</div>
+                        <h3>Expresiones faciales</h3>
+                        <p>
+                            Los movimientos del rostro pueden reflejar emociones
+                            como alegría, tristeza, sorpresa, miedo o enojo.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🙋</div>
+                        <h3>Gestos y movimientos</h3>
+                        <p>
+                            Los movimientos de las manos, brazos y cabeza ayudan
+                            a acompañar una explicación o expresar una reacción.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">👀</div>
+                        <h3>Contacto visual</h3>
+                        <p>
+                            La mirada puede demostrar atención, interés o incomodidad.
+                            Su significado también depende de la cultura y la situación.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🧍</div>
+                        <h3>Postura corporal</h3>
+                        <p>
+                            La manera de sentarnos, pararnos o movernos puede
+                            transmitir seguridad, cansancio, interés o tensión.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">📏</div>
+                        <h3>Proxémica</h3>
+                        <p>
+                            Estudia cómo utilizamos el espacio y la distancia
+                            física al relacionarnos con otras personas.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🔊</div>
+                        <h3>Paralenguaje</h3>
+                        <p>
+                            Incluye características de la voz como el tono,
+                            volumen, ritmo, velocidad y pausas. No son las
+                            palabras, sino la manera de pronunciarlas.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">⏳</div>
+                        <h3>Uso del tiempo</h3>
+                        <p>
+                            La puntualidad, las pausas y el tiempo que dedicamos
+                            a escuchar también pueden transmitir mensajes.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🤝</div>
+                        <h3>Contacto físico</h3>
+                        <p>
+                            Acciones como un saludo de mano, un abrazo o una
+                            palmada pueden comunicar cercanía, apoyo o respeto,
+                            siempre considerando los límites personales.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="destacado">
+                    <strong>Ejemplo cotidiano:</strong> alguien puede decir que
+                    está tranquilo, pero hablar con un tono elevado, fruncir el
+                    ceño y mantener una postura tensa. Sus palabras y su lenguaje
+                    corporal podrían transmitir mensajes diferentes. Por eso es
+                    importante interpretar el contexto y no sacar conclusiones
+                    únicamente por un gesto.
+                </div>
+            </div>
+        </section>
+
+        <!-- SUBJETIVO Y OBJETIVO -->
+        <section class="fondo-alterno" id="subjetivo">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Interpretación de los mensajes</small>
+                    <h2>Lo subjetivo y lo objetivo en una conversación</h2>
+                    <p>
+                        No todas las afirmaciones tienen el mismo origen:
+                        algunas expresan opiniones y otras describen hechos.
+                    </p>
+                </div>
+
+                <div class="dos-columnas">
+                    <article class="tarjeta">
+                        <div class="icono">💭</div>
+                        <h3>Lo subjetivo</h3>
+                        <p>
+                            Es aquello que depende de la opinión, percepción,
+                            experiencia, emociones o interpretación personal
+                            de alguien. Puede variar de una persona a otra.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "Esta película es aburrida".
+                            Es una opinión personal, porque otra persona puede
+                            disfrutarla.
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">📊</div>
+                        <h3>Lo objetivo</h3>
+                        <p>
+                            Se relaciona con hechos, datos o información que
+                            pueden comprobarse mediante evidencias y que no
+                            dependen únicamente de los sentimientos de quien habla.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "La película dura dos horas".
+                            Es un dato que puede verificarse.
+                        </div>
+                    </article>
+                </div>
+
+                <div class="destacado">
+                    <strong>¿Por qué es importante diferenciarlos?</strong>
+                    Porque permite evitar discusiones innecesarias. Una opinión
+                    no debe presentarse como si fuera un hecho, y un hecho
+                    comprobable no debería descartarse simplemente porque
+                    no coincide con nuestra opinión.
+                </div>
+            </div>
+        </section>
+
+        <!-- FUNCIONES DEL LENGUAJE -->
+        <section id="funciones">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Propósitos del mensaje</small>
+                    <h2>Funciones del lenguaje</h2>
+                    <p>
+                        El lenguaje cumple diferentes propósitos dependiendo
+                        de lo que queremos comunicar.
+                    </p>
+                </div>
+
+                <p class="introduccion">
+                    Las funciones del lenguaje explican la intención que tiene
+                    una persona cuando transmite un mensaje. El lingüista
+                    Roman Jakobson identificó seis funciones principales,
+                    relacionadas con los elementos que intervienen en la comunicación.
                 </p>
-                <br>
-                <p>
-                    Me gusta aportar ideas, asumir retos y buscar
-                    soluciones cuando se presentan dificultades.
-                    Considero que el liderazgo, la empatía y las
-                    ganas de aprender son cualidades importantes
-                    para crecer tanto personal como profesionalmente.
-                </p>
 
-            </article>
-        </div>
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="icono">🌍</div>
+                        <h3>1. Referencial o informativa</h3>
+                        <p>
+                            Se utiliza para transmitir información sobre hechos,
+                            situaciones o acontecimientos. Se centra en el contexto.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "Hoy es lunes y está lloviendo".
+                        </div>
+                    </article>
 
-    </div>
-</section>
+                    <article class="tarjeta">
+                        <div class="icono">❤️</div>
+                        <h3>2. Emotiva o expresiva</h3>
+                        <p>
+                            Permite manifestar sentimientos, emociones, opiniones
+                            y estados de ánimo del emisor.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "¡Estoy muy feliz por esta noticia!".
+                        </div>
+                    </article>
 
-<!-- 6. EVIDENCIA -->
-<section id="trabajos">
-    <div class="contenedor">
+                    <article class="tarjeta">
+                        <div class="icono">👉</div>
+                        <h3>3. Apelativa o conativa</h3>
+                        <p>
+                            Busca influir en el receptor, obtener una respuesta,
+                            dar una orden, hacer una petición o convencer.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "Por favor, cierra la puerta".
+                        </div>
+                    </article>
 
-        <div class="titulo">
-            <small>05 / Evidencia de aprendizaje</small>
-            <h2>Mi trabajo</h2>
-            <p>
-                Espacio destinado para presentar una evidencia
-                desarrollada durante mi proceso de formación.
-            </p>
-        </div>
+                    <article class="tarjeta">
+                        <div class="icono">📞</div>
+                        <h3>4. Fática o de contacto</h3>
+                        <p>
+                            Se utiliza para iniciar, mantener, comprobar o finalizar
+                            el contacto entre las personas que se comunican.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "¿Aló?, ¿me escuchas?".
+                        </div>
+                    </article>
 
-        <div class="portafolio">
+                    <article class="tarjeta">
+                        <div class="icono">🔤</div>
+                        <h3>5. Metalingüística</h3>
+                        <p>
+                            Se presenta cuando utilizamos el lenguaje para explicar
+                            el significado de una palabra o hablar del propio idioma.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "La palabra asertividad
+                            se relaciona con expresar ideas de manera respetuosa".
+                        </div>
+                    </article>
 
-            <article class="trabajo revelar">
+                    <article class="tarjeta">
+                        <div class="icono">🎨</div>
+                        <h3>6. Poética o estética</h3>
+                        <p>
+                            Se enfoca en la forma en que se construye el mensaje,
+                            utilizando recursos expresivos para producir belleza,
+                            ritmo o un efecto especial.
+                        </p>
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> "Tus palabras son puentes
+                            que acercan corazones".
+                        </div>
+                    </article>
+                </div>
 
-                <div class="trabajo-img">💻</div>
+                <div class="destacado">
+                    <strong>Para recordar:</strong> en una misma conversación
+                    pueden aparecer varias funciones del lenguaje. Sin embargo,
+                    normalmente una de ellas predomina según la intención
+                    principal del mensaje.
+                </div>
+            </div>
+        </section>
 
-                <div class="trabajo-info">
-                    <h3>Proyecto de Comunicación Asertiva</h3>
+        <!-- MODELOS DE COMUNICACIÓN -->
+        <section class="fondo-alterno" id="modelos">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Teorías de la comunicación</small>
+                    <h2>Modelo tradicional y modelo de Jakobson</h2>
+                    <p>
+                        Ambos modelos permiten comprender cómo se transmite
+                        un mensaje, pero no se enfocan exactamente en los mismos aspectos.
+                    </p>
+                </div>
+
+                <div class="dos-columnas">
+                    <article class="modelo">
+                        <h3>Modelo tradicional o lineal</h3>
+                        <p>
+                            Es una representación básica del proceso comunicativo.
+                            Explica cómo un mensaje pasa desde un emisor hasta un
+                            receptor mediante un canal. En el modelo de Shannon
+                            y Weaver también se considera el ruido, que puede
+                            interferir en la transmisión.
+                        </p>
+
+                        <div class="flujo">
+                            <span>Emisor</span>
+                            <b class="flecha">→</b>
+                            <span>Mensaje</span>
+                            <b class="flecha">→</b>
+                            <span>Canal</span>
+                            <b class="flecha">→</b>
+                            <span>Receptor</span>
+                        </div>
+
+                        <p>
+                            <strong>Elementos principales:</strong>
+                        </p>
+                        <ul class="lista">
+                            <li><strong>Emisor:</strong> quien origina el mensaje.</li>
+                            <li><strong>Mensaje:</strong> información que se transmite.</li>
+                            <li><strong>Canal:</strong> medio por el que circula el mensaje.</li>
+                            <li><strong>Receptor:</strong> quien recibe la información.</li>
+                            <li><strong>Ruido:</strong> interferencia que dificulta la comunicación.</li>
+                        </ul>
+
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> una persona envía un mensaje
+                            de texto y otra lo recibe. Si falla la conexión,
+                            aparece una interferencia en el proceso.
+                        </div>
+                    </article>
+
+                    <article class="modelo">
+                        <h3>Modelo de Roman Jakobson</h3>
+                        <p>
+                            Este modelo amplía la comprensión de la comunicación
+                            al identificar seis elementos que intervienen en
+                            el intercambio de mensajes. Cada elemento se relaciona
+                            con una función del lenguaje.
+                        </p>
+
+                        <div class="flujo">
+                            <span>Emisor</span>
+                            <b class="flecha">→</b>
+                            <span>Mensaje</span>
+                            <b class="flecha">→</b>
+                            <span>Receptor</span>
+                        </div>
+
+                        <p>
+                            <strong>Sus seis elementos son:</strong>
+                        </p>
+                        <ul class="lista">
+                            <li><strong>Emisor:</strong> quien transmite el mensaje.</li>
+                            <li><strong>Receptor:</strong> quien recibe el mensaje.</li>
+                            <li><strong>Mensaje:</strong> contenido que se comunica.</li>
+                            <li><strong>Contexto:</strong> situación o realidad a la que se refiere el mensaje.</li>
+                            <li><strong>Código:</strong> sistema de signos compartido, como un idioma.</li>
+                            <li><strong>Contacto:</strong> canal físico y conexión que permiten mantener la comunicación.</li>
+                        </ul>
+
+                        <div class="destacado">
+                            <strong>Ejemplo:</strong> dos personas conversan en
+                            español sobre una situación. Comparten un código,
+                            utilizan la voz como contacto y hablan sobre un
+                            contexto determinado.
+                        </div>
+                    </article>
+                </div>
+
+                <div class="encabezado" style="margin-top: 50px;">
+                    <h2>Comparación de los dos modelos</h2>
+                    <p>Sus principales diferencias se pueden observar en la siguiente tabla.</p>
+                </div>
+
+                <div class="tabla-contenedor">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aspecto</th>
+                                <th>Modelo tradicional</th>
+                                <th>Modelo de Jakobson</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Enfoque</td>
+                                <td>Transmisión de información.</td>
+                                <td>Elementos y propósitos del lenguaje.</td>
+                            </tr>
+                            <tr>
+                                <td>Elementos</td>
+                                <td>Emisor, mensaje, canal y receptor; el ruido puede interferir.</td>
+                                <td>Emisor, receptor, mensaje, contexto, código y contacto.</td>
+                            </tr>
+                            <tr>
+                                <td>Intención</td>
+                                <td>Explicar cómo llega un mensaje a su destinatario.</td>
+                                <td>Explicar cómo se organiza el mensaje y qué función cumple.</td>
+                            </tr>
+                            <tr>
+                                <td>Funciones del lenguaje</td>
+                                <td>No constituye su clasificación principal.</td>
+                                <td>Relaciona los elementos con seis funciones del lenguaje.</td>
+                            </tr>
+                            <tr>
+                                <td>Ejemplo</td>
+                                <td>Enviar y recibir un mensaje por teléfono.</td>
+                                <td>Analizar si ese mensaje informa, expresa emociones o solicita algo.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="destacado">
+                    <strong>Conclusión:</strong> el modelo tradicional ayuda a
+                    entender el recorrido de la información, mientras que el
+                    modelo de Jakobson permite analizar los elementos que hacen
+                    posible la comunicación y la intención del mensaje.
+                </div>
+            </div>
+        </section>
+
+        <!-- IMPORTANCIA EN LA VIDA COTIDIANA -->
+        <section id="importancia">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Aplicación cotidiana</small>
+                    <h2>¿Por qué es importante comunicarnos bien?</h2>
+                    <p>
+                        La comunicación influye en nuestras relaciones,
+                        decisiones y en la forma de afrontar los problemas.
+                    </p>
+                </div>
+
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="icono">🧠</div>
+                        <h3>Mejora la comprensión</h3>
+                        <p>
+                            Ayuda a expresar las ideas con claridad y a evitar
+                            confusiones que pueden surgir por mensajes incompletos.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">❤️</div>
+                        <h3>Fortalece las relaciones</h3>
+                        <p>
+                            Permite construir vínculos basados en la confianza,
+                            el respeto y la comprensión mutua.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">⚖️</div>
+                        <h3>Ayuda a resolver conflictos</h3>
+                        <p>
+                            Facilita expresar desacuerdos sin recurrir a los
+                            insultos, las amenazas o las discusiones innecesarias.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🌱</div>
+                        <h3>Fortalece la confianza personal</h3>
+                        <p>
+                            Nos permite expresar nuestras necesidades y defender
+                            nuestras opiniones sin sentir que debemos imponerlas.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">🤝</div>
+                        <h3>Facilita la convivencia</h3>
+                        <p>
+                            Contribuye a crear ambientes donde las personas pueden
+                            participar, escuchar y llegar a acuerdos.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="icono">💡</div>
+                        <h3>Favorece el aprendizaje</h3>
+                        <p>
+                            Preguntar, escuchar y compartir conocimientos permite
+                            comprender nuevas ideas y aprender de otras personas.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section class="fondo-alterno" id="sobre-mi">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Presentación personal</small>
+                    <h2>Sobre mí</h2>
+                    <p>Un poco sobre la persona detrás de este proyecto.</p>
+                </div>
+
+                <div class="perfil">
+                    <div class="avatar">👨‍💻</div>
+                    <h3>José Ismael Díaz Vidarte</h3>
+                    <p>18 años · Medellín, Colombia</p>
+                    <br>
+                    <p>
+                        Soy bachiller técnico en Sistemas Teleinformática y
+                        actualmente soy aprendiz del SENA en el programa de
+                        Análisis y Desarrollo de Software.
+                    </p>
+                    <br>
+                    <p>
+                        Me considero una persona que aprende rápido, con interés
+                        por la tecnología y por adquirir nuevos conocimientos.
+                        También valoro el respeto, la empatía, el liderazgo y
+                        la capacidad de trabajar con otras personas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFLEXIÓN PERSONAL -->
+        <section id="reflexion">
+            <div class="contenedor revelar">
+                <div class="encabezado">
+                    <small>Opinión personal</small>
+                    <h2>Mi reflexión sobre la comunicación</h2>
+                    <p>
+                        Lo que aprendí y la importancia que tiene este tema
+                        en mi vida.
+                    </p>
+                </div>
+
+                <div class="reflexion">
+                    <h3>La comunicación va más allá de hablar</h3>
 
                     <p>
-                        <strong>Aprendiz:</strong>
-                        José Ismael Díaz Vidarte
+                        Considero que la comunicación es una de las cosas más
+                        importantes en la vida, porque está presente en casi
+                        todo lo que hacemos. Desde una conversación familiar
+                        hasta una situación en la que debemos tomar una decisión,
+                        siempre necesitamos expresar algo y comprender a los demás.
                     </p>
 
                     <p>
-                        Desarrollo de una página web educativa
-                        sobre la importancia de la comunicación
-                        asertiva en el desempeño del tecnólogo
-                        en Análisis y Desarrollo de Software.
+                        Algo que me parece importante es entender que no todas
+                        las personas piensan igual. A veces podemos tener una
+                        opinión diferente y eso no significa que alguien esté
+                        equivocado. Por eso considero que aprender a escuchar
+                        y respetar otros puntos de vista es tan importante como
+                        saber expresar los propios.
                     </p>
 
-                    <a href="https://drive.google.com/file/d/1oBcxVSUvQChOFKo6LRYGdMgroaTn7Rq2/view?usp=classroom_web&authuser=0"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="boton">
-                        La Sapa Caramelo ↗
-                    </a>
-                     <a href="https://drive.google.com/file/d/1ZwFpru_XgEjRy4wmwhM-cUb7SoT0niq1/view?usp=classroom_web&authuser=0"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="boton">
-                         tipos de comunicacion ↗
-                    </a>
-                     <a href="https://drive.google.com/file/d/1g-I0ml07R6vk7KvK9rufaF3PHsbdd2Sj/view?usp=classroom_web&authuser=0"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="boton">
-                        presentacion_fatica ↗
-                    </a>
-                    <a href="https://drive.google.com/file/d/1uzvVefB5Y43DQTtL24TQGwfYyBITEDue/view?usp=classroom_web&authuser=0"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="boton">
-                         reflexion_pelicula ↗
-                    </a>
+                    <p>
+                        También pienso que la forma en que decimos las cosas
+                        puede cambiar completamente el resultado de una
+                        conversación. No es lo mismo expresar una molestia
+                        con tranquilidad que hacerlo mediante gritos o indirectas.
+                        Muchas veces los problemas no comienzan por lo que
+                        queremos decir, sino por la manera en que lo expresamos.
+                    </p>
 
+                    <p>
+                        Personalmente, considero que debo seguir fortaleciendo
+                        mi capacidad de escuchar, controlar mis reacciones y
+                        expresar mis ideas con mayor claridad. La comunicación
+                        asertiva no significa que nunca tendremos diferencias,
+                        sino que podemos enfrentarlas sin perder el respeto.
+                    </p>
+
+                    <p>
+                        Finalmente, me quedo con la idea de que comunicarnos
+                        bien no solo sirve para evitar conflictos, sino también
+                        para construir relaciones más sinceras, comprender
+                        diferentes formas de pensar y convivir mejor con quienes
+                        nos rodean.
+                    </p>
                 </div>
-            </article>
+            </div>
+        </section>
 
-        </div>
-    </div>
-</section>
+    </main>
 
-<!-- 7. REFLEXIÓN FINAL -->
-<section id="reflexiones">
-    <div class="contenedor">
-
-        <div class="titulo">
-            <small>06 / Aprendizaje personal</small>
-            <h2>Mi reflexión final</h2>
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="contenedor">
             <p>
-                Lo que me llevo de la competencia de Comunicaciones
-                al finalizar el trimestre.
+                Proyecto individual realizado por
+                <strong>José Ismael Díaz Vidarte</strong>
             </p>
+            <p>Programa: Análisis y Desarrollo de Software · SENA</p>
+            <p style="margin-top: 10px;">COMUNICASOFT © 2026</p>
         </div>
+    </footer>
 
-        <div class="reflexiones">
+    <script>
+        // MENÚ RESPONSIVE
+        const menuBtn = document.getElementById("menuBtn");
+        const menu = document.getElementById("menu");
 
-            <article class="reflexion revelar">
+        menuBtn.addEventListener("click", () => {
+            menu.classList.toggle("activo");
 
-                <div class="comillas">“</div>
-
-                <p>
-                    Durante esta competencia aprendí que comunicarse
-                    bien es una habilidad que va mucho más allá de
-                    saber hablar. Entendí la importancia de escuchar,
-                    expresar mis ideas con respeto y saber cómo
-                    relacionarme con diferentes personas.
-                </p>
-
-                <p>
-                    Algo que considero importante es que, como futuro
-                    desarrollador de software, no puedo enfocarme
-                    únicamente en aprender lenguajes de programación
-                    o herramientas tecnológicas. También debo aprender
-                    a explicar mis ideas, trabajar en equipo y aceptar
-                    que otras personas pueden tener mejores propuestas
-                    o diferentes formas de solucionar un problema.
-                </p>
-
-                <p>
-                    Personalmente, esta competencia me ayudó a valorar
-                    más la empatía, el respeto y la responsabilidad
-                    al momento de comunicarme. Sé que todavía tengo
-                    cosas por mejorar, pero quiero seguir desarrollando
-                    estas habilidades porque estoy convencido de que
-                    serán importantes en mi vida laboral y personal.
-                </p>
-
-                <p>
-                    Me quedo con una enseñanza: un buen profesional
-                    no es solamente quien sabe hacer las cosas,
-                    sino también quien sabe compartir sus conocimientos,
-                    escuchar a los demás y construir soluciones
-                    junto a otras personas.
-                </p>
-
-                <h3>José Ismael Díaz Vidarte</h3>
-                <small>Aprendiz de Análisis y Desarrollo de Software - SENA</small>
-
-            </article>
-
-        </div>
-    </div>
-</section>
-
-<!-- 8. PIE DE PÁGINA -->
-<footer>
-    <div class="contenedor">
-
-        <h3>COMUNICA<span style="color:white">SOFT.</span></h3>
-
-        <p>
-            Proyecto individual realizado por
-            <strong>José Ismael Díaz Vidarte</strong>
-        </p>
-
-        <p>
-            SENA - Análisis y Desarrollo de Software
-            - Trimestre [3/2026]
-        </p>
-
-        <p class="copyright">
-            Formación en Comunicaciones | 2026
-            <br>
-            Aprendiendo a comunicar, creciendo como profesional.
-        </p>
-
-    </div>
-</footer>
-
-<script>
-
-    // MENÚ RESPONSIVE
-
-    const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
-
-    menuBtn.addEventListener("click", () => {
-
-        navLinks.classList.toggle("active");
-
-        const abierto = navLinks.classList.contains("active");
-
-        menuBtn.textContent = abierto ? "✕" : "☰";
-
-        menuBtn.setAttribute("aria-expanded", abierto);
-
-    });
-
-    // CERRAR MENÚ AL SELECCIONAR UNA SECCIÓN
-
-    document.querySelectorAll(".nav-links a").forEach(enlace => {
-
-        enlace.addEventListener("click", () => {
-
-            navLinks.classList.remove("active");
-
-            menuBtn.textContent = "☰";
-
-            menuBtn.setAttribute("aria-expanded", "false");
-
+            const abierto = menu.classList.contains("activo");
+            menuBtn.setAttribute("aria-expanded", abierto);
+            menuBtn.textContent = abierto ? "✕" : "☰";
         });
 
-    });
+        // CERRAR MENÚ AL SELECCIONAR UNA SECCIÓN
+        const enlaces = document.querySelectorAll(".menu a");
 
-    // ANIMACIONES AL HACER SCROLL
-
-    const elementos = document.querySelectorAll(".revelar");
-
-    const observador = new IntersectionObserver((entradas) => {
-
-        entradas.forEach(entrada => {
-
-            if (entrada.isIntersecting) {
-
-                entrada.target.classList.add("visible");
-
-                observador.unobserve(entrada.target);
-
-            }
-
+        enlaces.forEach(enlace => {
+            enlace.addEventListener("click", () => {
+                menu.classList.remove("activo");
+                menuBtn.setAttribute("aria-expanded", "false");
+                menuBtn.textContent = "☰";
+            });
         });
 
-    }, {
-        threshold: 0.12
-    });
+        // ANIMACIÓN DE APARICIÓN
+        const elementos = document.querySelectorAll(".revelar");
 
-    elementos.forEach(elemento => {
+        if ("IntersectionObserver" in window) {
+            const observador = new IntersectionObserver((entradas, observer) => {
+                entradas.forEach(entrada => {
+                    if (entrada.isIntersecting) {
+                        entrada.target.classList.add("visible");
+                        observer.unobserve(entrada.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
 
-        observador.observe(elemento);
-
-    });
-
-</script>
+            elementos.forEach(elemento => {
+                observador.observe(elemento);
+            });
+        } else {
+            elementos.forEach(elemento => {
+                elemento.classList.add("visible");
+            });
+        }
+    </script>
 
 </body>
 </html>
